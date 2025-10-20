@@ -1,0 +1,2397 @@
+{
+  "metadata": {
+    "dataset_name": "Acme Enterprise Platform Retrieval Evaluation Dataset",
+    "version": "1.0",
+    "document_source": "Acme Enterprise Platform Documentation v4.1",
+    "total_questions": 100,
+    "document_pages": 22,
+    "annotation_date": "2025-01-20",
+    "relevance_scale": "0-3 TREC-style graded relevance",
+    "relevance_definitions": {
+      "3": "Perfectly relevant - directly and completely answers the question",
+      "2": "Highly relevant - contains substantial answer information",
+      "1": "Marginally relevant - provides context or background",
+      "0": "Irrelevant - does not address the question"
+    },
+    "chunking_strategy": {
+      "method": "semantic_section_based",
+      "chunk_size": 512,
+      "overlap": 50,
+      "total_chunks": 47
+    }
+  },
+  "questions": [
+    {
+      "question_id": "Q001",
+      "question": "Describe the specific policies and controls available to prevent data loss and control information flow from the Acme application on unmanaged, employee-owned mobile devices. Detail how data can be contained within the application and what actions can be taken if a device is compromised or lost.",
+      "question_type": "summary",
+      "difficulty": "medium",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "detailed_list",
+      "keywords": [
+        "mobile",
+        "BYOD",
+        "MAM",
+        "data loss prevention",
+        "security controls",
+        "remote wipe"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 19,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Contains complete table of mobile security controls: Enforce App PIN/Biometrics, Block Copy/Paste, Control File Downloads, Prevent Screen Capture, Remote Wipe, Jailbreak/Root Detection"
+        },
+        {
+          "chunk_id": "chunk_037",
+          "page": 19,
+          "section": "15.1 MDM & MAM Integration",
+          "relevance_score": 2,
+          "reasoning": "Explains MAM (Mobile Application Management) for BYOD scenarios and containerization approach to protect corporate data"
+        },
+        {
+          "chunk_id": "chunk_023",
+          "page": 10,
+          "section": "6.4 Data Loss Prevention (DLP)",
+          "relevance_score": 1,
+          "reasoning": "Provides general DLP context including integration with CASB/DLP solutions"
+        }
+      ]
+    },
+    {
+      "question_id": "Q002",
+      "question": "What is Acme's guiding architectural philosophy for security? Describe the core principles of this architecture, such as how it redefines the security perimeter and its approach to access control.",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "security_architecture",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "Zero Trust",
+        "security architecture",
+        "access control",
+        "security perimeter"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_029",
+          "page": 14,
+          "section": "12.1 Zero Trust Architecture Philosophy",
+          "relevance_score": 3,
+          "reasoning": "Explicitly describes Zero Trust philosophy with four core principles: Identity as the Perimeter, Least Privilege Access, Micro-segmentation, Continuous Verification"
+        },
+        {
+          "chunk_id": "chunk_016",
+          "page": 8,
+          "section": "5. Enterprise-Grade Security",
+          "relevance_score": 2,
+          "reasoning": "Introduces defense-in-depth strategy and overall security foundation"
+        },
+        {
+          "chunk_id": "chunk_030",
+          "page": 15,
+          "section": "12.2 Proactive Threat Intelligence Program",
+          "relevance_score": 1,
+          "reasoning": "Provides context on proactive security posture complementing Zero Trust"
+        }
+      ]
+    },
+    {
+      "question_id": "Q003",
+      "question": "Describe the platform's native capabilities for exporting detailed audit logs and the specific mechanisms or connectors provided for integration with enterprise Security Information and Event Management (SIEM) platforms.",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "compliance_monitoring",
+      "expected_answer_type": "technical_details",
+      "keywords": [
+        "audit logs",
+        "SIEM",
+        "integration",
+        "monitoring",
+        "Splunk",
+        "QRadar"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_036",
+          "page": 18,
+          "section": "13.3 Comprehensive Audit Logs for SIEM Integration",
+          "relevance_score": 3,
+          "reasoning": "Details Audit Log API, pre-built connectors, standardized formats (CEF, LEEF), and explicit SIEM platform support (Splunk, QRadar, Microsoft Sentinel)"
+        },
+        {
+          "chunk_id": "chunk_035",
+          "page": "17-18",
+          "section": "13.3 Key Logged Events",
+          "relevance_score": 2,
+          "reasoning": "Lists all logged event categories: User Activity, Administrative Actions, Channel & File Activity, Access & Export"
+        },
+        {
+          "chunk_id": "chunk_017",
+          "page": 9,
+          "section": "5.3 Network and Infrastructure Security",
+          "relevance_score": 1,
+          "reasoning": "Mentions IDS/IPS monitoring providing broader security monitoring context"
+        }
+      ]
+    },
+    {
+      "question_id": "Q004",
+      "question": "For compliance purposes, we must enforce policies that actively prevent communication between specific user groups. What platform feature allows an administrator to create such a policy, and what is the user experience for individuals in groups where this communication control is enforced?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "compliance_governance",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Information Barriers",
+        "Ethical Walls",
+        "compliance",
+        "FINRA",
+        "user groups"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_034",
+          "page": 17,
+          "section": "13.2 Ethical Walls & Information Barriers",
+          "relevance_score": 3,
+          "reasoning": "Complete description of Information Barriers feature with specific user experience: cannot initiate DM, cannot be added to same private channel, hidden from search/@mentions"
+        },
+        {
+          "chunk_id": "chunk_033",
+          "page": "16-17",
+          "section": "13.1 Customizable Data Retention Policies",
+          "relevance_score": 1,
+          "reasoning": "Provides general governance context for policy enforcement"
+        },
+        {
+          "chunk_id": "chunk_022",
+          "page": 10,
+          "section": "6.3 eDiscovery & Legal Hold",
+          "relevance_score": 1,
+          "reasoning": "Related compliance feature providing background context"
+        }
+      ]
+    },
+    {
+      "question_id": "Q005",
+      "question": "Beyond the governance of customer data used by AI features, what is Acme's framework for the responsible development of the AI models themselves? Specifically, what is your policy regarding the sourcing of training data for global models, and what governance processes are in place to validate models for fairness and bias before deployment?",
+      "question_type": "reasoning",
+      "difficulty": "hard",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "comprehensive_policy",
+      "keywords": [
+        "AI ethics",
+        "model governance",
+        "training data",
+        "bias testing",
+        "fairness"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_039",
+          "page": 18,
+          "section": "14.2 AI Model Governance and Validation",
+          "relevance_score": 3,
+          "reasoning": "Explicitly addresses data sourcing policy (no customer content for multi-tenant models), bias testing, red teaming, and continuous monitoring"
+        },
+        {
+          "chunk_id": "chunk_040",
+          "page": 18,
+          "section": "14.1 Acme's AI Ethics Framework",
+          "relevance_score": 3,
+          "reasoning": "Details four core principles: Fairness & Impartiality, Transparency & Explainability, Accountability & Human-in-the-Loop, Privacy & Security by Design"
+        },
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.4 AI and Data Governance",
+          "relevance_score": 2,
+          "reasoning": "Covers data isolation and admin controls complementing model governance"
+        }
+      ]
+    },
+    {
+      "question_id": "Q006",
+      "question": "What encryption standards does Acme use for data in transit and at rest?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "security_encryption",
+      "expected_answer_type": "technical_specification",
+      "keywords": [
+        "encryption",
+        "TLS",
+        "AES-256",
+        "data at rest",
+        "data in transit"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_017",
+          "page": 8,
+          "section": "5.1 Data Encryption",
+          "relevance_score": 3,
+          "reasoning": "Specifies TLS 1.3 for data in transit and AES-256 for data at rest"
+        },
+        {
+          "chunk_id": "chunk_018",
+          "page": "8-9",
+          "section": "5.2 Identity and Access Management (IAM)",
+          "relevance_score": 1,
+          "reasoning": "Related security controls providing context"
+        }
+      ]
+    },
+    {
+      "question_id": "Q007",
+      "question": "Can enterprise customers manage their own encryption keys? If so, what is this feature called and where are the keys stored?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "security_encryption",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Enterprise Key Management",
+        "EKM",
+        "AWS KMS",
+        "encryption keys"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_017",
+          "page": 8,
+          "section": "5.1 Data Encryption - Enterprise Key Management (EKM)",
+          "relevance_score": 3,
+          "reasoning": "Describes EKM feature allowing customers to use own encryption keys in their AWS KMS instance"
+        }
+      ]
+    },
+    {
+      "question_id": "Q008",
+      "question": "What identity providers does Acme support for Single Sign-On (SSO) integration?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "identity_management",
+      "expected_answer_type": "list",
+      "keywords": [
+        "SSO",
+        "SAML",
+        "OpenID Connect",
+        "Okta",
+        "Azure AD"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_018",
+          "page": "8-9",
+          "section": "5.2 Identity and Access Management (IAM)",
+          "relevance_score": 3,
+          "reasoning": "Lists supported protocols (SAML 2.0, OpenID Connect) and example providers (Okta, Azure AD, Ping Identity)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q009",
+      "question": "How does Acme implement Role-Based Access Control (RBAC)?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "identity_management",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "RBAC",
+        "roles",
+        "permissions",
+        "access control"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_018",
+          "page": 9,
+          "section": "5.2 Identity and Access Management (IAM) - RBAC",
+          "relevance_score": 3,
+          "reasoning": "Describes granular permissions assignment and ability to define custom roles"
+        }
+      ]
+    },
+    {
+      "question_id": "Q010",
+      "question": "What is SCIM provisioning and how does it benefit user lifecycle management?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "identity_management",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "SCIM",
+        "provisioning",
+        "user lifecycle",
+        "automation"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_018",
+          "page": 9,
+          "section": "5.2 Identity and Access Management (IAM) - SCIM Provisioning",
+          "relevance_score": 3,
+          "reasoning": "Explains SCIM automates user creation, updates, and deactivation synchronized with central identity provider"
+        }
+      ]
+    },
+    {
+      "question_id": "Q011",
+      "question": "Describe Acme's network security infrastructure, including protection against common web attacks.",
+      "question_type": "summary",
+      "difficulty": "medium",
+      "topic_category": "network_security",
+      "expected_answer_type": "technical_overview",
+      "keywords": [
+        "VPC",
+        "WAF",
+        "IDS/IPS",
+        "DDoS",
+        "AWS"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_019",
+          "page": 9,
+          "section": "5.3 Network and Infrastructure Security",
+          "relevance_score": 3,
+          "reasoning": "Comprehensive description of VPC isolation, WAF for XSS/SQL injection, IDS/IPS monitoring, and DDoS mitigation"
+        }
+      ]
+    },
+    {
+      "question_id": "Q012",
+      "question": "What security testing does Acme perform on its application code?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "application_security",
+      "expected_answer_type": "list",
+      "keywords": [
+        "SDLC",
+        "penetration testing",
+        "SAST",
+        "DAST",
+        "vulnerability management"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_020",
+          "page": 9,
+          "section": "5.4 Application Security & DevSecOps",
+          "relevance_score": 3,
+          "reasoning": "Details Secure SDLC, third-party penetration testing by CREST-certified firms, automated security testing (SAST/DAST), and bug bounty program"
+        }
+      ]
+    },
+    {
+      "question_id": "Q013",
+      "question": "How often does Acme conduct penetration testing, and who performs it?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "application_security",
+      "expected_answer_type": "specific_detail",
+      "keywords": [
+        "penetration testing",
+        "CREST",
+        "annual",
+        "independent"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_020",
+          "page": 9,
+          "section": "5.4 Application Security & DevSecOps - Third-Party Penetration Testing",
+          "relevance_score": 3,
+          "reasoning": "States annual penetration tests conducted by independent CREST-certified security firms"
+        }
+      ]
+    },
+    {
+      "question_id": "Q014",
+      "question": "What compliance certifications and attestations does Acme maintain?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "compliance",
+      "expected_answer_type": "list",
+      "keywords": [
+        "SOC 2",
+        "ISO 27001",
+        "GDPR",
+        "HIPAA",
+        "FedRAMP"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_021",
+          "page": 10,
+          "section": "6.1 Global Certifications and Attestations",
+          "relevance_score": 3,
+          "reasoning": "Complete list: SOC 2 Type II, SOC 3, ISO 27001, ISO 27017, ISO 27018, GDPR compliance, HIPAA support, FedRAMP Moderate (in-process)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q015",
+      "question": "Can customers choose where their data is stored geographically?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "compliance",
+      "expected_answer_type": "yes_no_with_details",
+      "keywords": [
+        "data residency",
+        "data sovereignty",
+        "geographic regions"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_022",
+          "page": 10,
+          "section": "6.2 Data Residency and Sovereignty",
+          "relevance_score": 3,
+          "reasoning": "States customers can select geographic region (US, EU, Australia) for primary data storage"
+        }
+      ]
+    },
+    {
+      "question_id": "Q016",
+      "question": "What tools does Acme provide for eDiscovery and legal hold processes?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "compliance",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "eDiscovery",
+        "legal hold",
+        "Smarsh",
+        "Global Relay"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_022",
+          "page": 10,
+          "section": "6.3 eDiscovery & Legal Hold",
+          "relevance_score": 3,
+          "reasoning": "Describes eDiscovery API for third-party tool integration and custodian-based legal hold that preserves data even if users try to delete"
+        }
+      ]
+    },
+    {
+      "question_id": "Q017",
+      "question": "How does Acme integrate with Data Loss Prevention (DLP) solutions?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "security_compliance",
+      "expected_answer_type": "technical_details",
+      "keywords": [
+        "DLP",
+        "CASB",
+        "real-time monitoring",
+        "sensitive data"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_023",
+          "page": 10,
+          "section": "6.4 Data Loss Prevention (DLP)",
+          "relevance_score": 3,
+          "reasoning": "Explains API integration with CASB/DLP solutions for real-time monitoring of sensitive content with automated actions"
+        }
+      ]
+    },
+    {
+      "question_id": "Q018",
+      "question": "What is Acme's uptime SLA for Enterprise plan customers?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "reliability",
+      "expected_answer_type": "specific_number",
+      "keywords": [
+        "SLA",
+        "uptime",
+        "99.99%",
+        "availability"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_024",
+          "page": 11,
+          "section": "7. Reliability & Disaster Recovery",
+          "relevance_score": 3,
+          "reasoning": "States 99.99% uptime SLA for Enterprise plan customers"
+        },
+        {
+          "chunk_id": "chunk_045",
+          "page": 22,
+          "section": "17.3 Service Level Agreement (SLA) Breakdown",
+          "relevance_score": 3,
+          "reasoning": "Provides detailed SLA definition and exclusions"
+        }
+      ]
+    },
+    {
+      "question_id": "Q019",
+      "question": "Explain Acme's high-availability architecture approach.",
+      "question_type": "summary",
+      "difficulty": "medium",
+      "topic_category": "reliability",
+      "expected_answer_type": "technical_overview",
+      "keywords": [
+        "multi-AZ",
+        "availability zones",
+        "redundancy",
+        "failover"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_024",
+          "page": 11,
+          "section": "7.1 High-Availability Architecture",
+          "relevance_score": 3,
+          "reasoning": "Details multi-AZ deployment, redundancy at every layer, automated health checks and failover"
+        }
+      ]
+    },
+    {
+      "question_id": "Q020",
+      "question": "What are Acme's Recovery Point Objective (RPO) and Recovery Time Objective (RTO)?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "disaster_recovery",
+      "expected_answer_type": "specific_numbers",
+      "keywords": [
+        "RPO",
+        "RTO",
+        "15 minutes",
+        "4 hours",
+        "backup"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_025",
+          "page": 11,
+          "section": "7.2 Backup and Recovery Strategy",
+          "relevance_score": 3,
+          "reasoning": "Specifies RPO of 15 minutes and RTO of 4 hours"
+        }
+      ]
+    },
+    {
+      "question_id": "Q021",
+      "question": "How does Acme protect backups from being tampered with or deleted?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "disaster_recovery",
+      "expected_answer_type": "technical_details",
+      "keywords": [
+        "immutable backups",
+        "backup protection",
+        "retention"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_025",
+          "page": 11,
+          "section": "7.2 Backup and Recovery Strategy - Immutable Backups",
+          "relevance_score": 3,
+          "reasoning": "Describes backups stored in separate access-controlled environment as immutable for defined retention period"
+        }
+      ]
+    },
+    {
+      "question_id": "Q022",
+      "question": "Does Acme have a disaster recovery site in a different geographic region?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "disaster_recovery",
+      "expected_answer_type": "yes_no_with_details",
+      "keywords": [
+        "multi-region DR",
+        "disaster recovery",
+        "warm standby"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_026",
+          "page": 11,
+          "section": "7.3 Disaster Recovery (DR) Plan and Testing",
+          "relevance_score": 3,
+          "reasoning": "States warm standby DR site maintained in separate geographic region with asynchronous replication"
+        }
+      ]
+    },
+    {
+      "question_id": "Q023",
+      "question": "How often does Acme test its disaster recovery plan?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "disaster_recovery",
+      "expected_answer_type": "frequency",
+      "keywords": [
+        "DR testing",
+        "annual",
+        "failover test"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_026",
+          "page": "11-12",
+          "section": "7.3 Disaster Recovery (DR) Plan and Testing",
+          "relevance_score": 3,
+          "reasoning": "Specifies annual DR testing with full failover to DR site"
+        }
+      ]
+    },
+    {
+      "question_id": "Q024",
+      "question": "What type of architecture does the Acme platform use?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "architecture",
+      "expected_answer_type": "architecture_type",
+      "keywords": [
+        "microservices",
+        "cloud-native",
+        "AWS"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_027",
+          "page": 12,
+          "section": "8.1 High-Level System Architecture",
+          "relevance_score": 3,
+          "reasoning": "Describes microservices-based architecture hosted on AWS"
+        }
+      ]
+    },
+    {
+      "question_id": "Q025",
+      "question": "What are the main layers of Acme's system architecture?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "architecture",
+      "expected_answer_type": "list",
+      "keywords": [
+        "client layer",
+        "edge layer",
+        "service layer",
+        "data layer"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_027",
+          "page": 12,
+          "section": "8.1 High-Level System Architecture",
+          "relevance_score": 3,
+          "reasoning": "Lists four layers: Client Layer, Edge Layer, Service Layer, Data Layer"
+        }
+      ]
+    },
+    {
+      "question_id": "Q026",
+      "question": "What types of APIs does Acme provide for integration?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "integrations",
+      "expected_answer_type": "list",
+      "keywords": [
+        "Web API",
+        "Events API",
+        "Workflow Builder API",
+        "REST"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 12,
+          "section": "8.2 Robust API and Integration Ecosystem",
+          "relevance_score": 3,
+          "reasoning": "Lists three APIs: Web API (RESTful), Events API (real-time event-driven), Workflow Builder API"
+        }
+      ]
+    },
+    {
+      "question_id": "Q027",
+      "question": "Who is the Chief Security Officer (CSO) at Acme?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "company_info",
+      "expected_answer_type": "name",
+      "keywords": [
+        "CSO",
+        "Chief Security Officer",
+        "Robert Chen"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "9.1 Leadership Team",
+          "relevance_score": 3,
+          "reasoning": "Lists Robert Chen as Chief Security Officer"
+        }
+      ]
+    },
+    {
+      "question_id": "Q028",
+      "question": "What are the core principles of Acme's Zero Trust architecture?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "security_architecture",
+      "expected_answer_type": "list",
+      "keywords": [
+        "Zero Trust",
+        "Identity as Perimeter",
+        "Least Privilege",
+        "Micro-segmentation",
+        "Continuous Verification"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_029",
+          "page": "14-15",
+          "section": "12.1 Zero Trust Architecture Philosophy",
+          "relevance_score": 3,
+          "reasoning": "Lists four key principles: Identity as the Perimeter, Least Privilege Access, Micro-segmentation, Continuous Verification"
+        }
+      ]
+    },
+    {
+      "question_id": "Q029",
+      "question": "What is micro-segmentation in the context of Acme's security architecture?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "security_architecture",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "micro-segmentation",
+        "network segmentation",
+        "containment"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_029",
+          "page": 15,
+          "section": "12.1 Zero Trust Architecture Philosophy - Micro-segmentation",
+          "relevance_score": 3,
+          "reasoning": "Explains production network segmented into isolated zones to contain compromises"
+        }
+      ]
+    },
+    {
+      "question_id": "Q030",
+      "question": "What sources does Acme use for threat intelligence?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "threat_management",
+      "expected_answer_type": "list",
+      "keywords": [
+        "threat intelligence",
+        "OSINT",
+        "threat feeds",
+        "ISACs"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_030",
+          "page": 15,
+          "section": "12.2 Proactive Threat Intelligence Program",
+          "relevance_score": 3,
+          "reasoning": "Lists three sources: OSINT (Open-Source Intelligence), Commercial Threat Feeds, ISACs (Information Sharing and Analysis Centers)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q031",
+      "question": "Describe Acme's incident response lifecycle phases.",
+      "question_type": "summary",
+      "difficulty": "medium",
+      "topic_category": "incident_response",
+      "expected_answer_type": "process_description",
+      "keywords": [
+        "incident response",
+        "NIST",
+        "SOC",
+        "containment",
+        "eradication"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_031",
+          "page": 15,
+          "section": "12.3 Incident Response Lifecycle",
+          "relevance_score": 3,
+          "reasoning": "Details six NIST-based phases: Preparation, Detection & Analysis, Containment, Eradication, Recovery, Post-Incident Activity"
+        }
+      ]
+    },
+    {
+      "question_id": "Q032",
+      "question": "Will enterprise customers be notified of security incidents affecting their data?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "incident_response",
+      "expected_answer_type": "yes_no_with_details",
+      "keywords": [
+        "incident notification",
+        "security incident",
+        "customer notification"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_031",
+          "page": 16,
+          "section": "12.3 Incident Response Lifecycle",
+          "relevance_score": 3,
+          "reasoning": "States customers will be notified of incidents impacting their data per contractual obligations and regulations"
+        }
+      ]
+    },
+    {
+      "question_id": "Q033",
+      "question": "What is a Software Bill of Materials (SBOM) and why does Acme maintain one?",
+      "question_type": "reasoning",
+      "difficulty": "hard",
+      "topic_category": "supply_chain_security",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "SBOM",
+        "dependencies",
+        "vulnerability",
+        "Log4j"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_032",
+          "page": 16,
+          "section": "12.4 Software Supply Chain Security (SBOM)",
+          "relevance_score": 3,
+          "reasoning": "Explains SBOM provides complete inventory of software components enabling rapid impact analysis for new vulnerabilities"
+        }
+      ]
+    },
+    {
+      "question_id": "Q034",
+      "question": "How does Acme scan dependencies for vulnerabilities in its CI/CD pipeline?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "supply_chain_security",
+      "expected_answer_type": "technical_process",
+      "keywords": [
+        "dependency scanning",
+        "CVE",
+        "CI/CD",
+        "vulnerabilities"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_032",
+          "page": 16,
+          "section": "12.4 Software Supply Chain Security - Dependency Scanning",
+          "relevance_score": 3,
+          "reasoning": "States all dependencies automatically scanned for CVEs in CI/CD pipeline with builds failing on critical vulnerabilities"
+        }
+      ]
+    },
+    {
+      "question_id": "Q035",
+      "question": "Can customers create different data retention policies for different channels?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "data_governance",
+      "expected_answer_type": "yes_no_with_details",
+      "keywords": [
+        "data retention",
+        "granular policies",
+        "channels"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_033",
+          "page": "16-17",
+          "section": "13.1 Customizable Data Retention Policies - Granular Policies",
+          "relevance_score": 3,
+          "reasoning": "Explains custom policies can be defined for specific channels or user groups with examples"
+        }
+      ]
+    },
+    {
+      "question_id": "Q036",
+      "question": "What actions can data retention policies perform?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "data_governance",
+      "expected_answer_type": "list",
+      "keywords": [
+        "retention policy",
+        "retain data",
+        "delete data"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_033",
+          "page": 17,
+          "section": "13.1 Customizable Data Retention Policies - Policy Actions",
+          "relevance_score": 3,
+          "reasoning": "Lists two actions: Retain data (keep for specified period), Delete data (automatically delete after period)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q037",
+      "question": "What regulation is mentioned in connection with Information Barriers?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "compliance",
+      "expected_answer_type": "regulation_name",
+      "keywords": [
+        "FINRA",
+        "Rule 2241",
+        "Information Barriers"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_034",
+          "page": 17,
+          "section": "13.2 Ethical Walls & Information Barriers",
+          "relevance_score": 3,
+          "reasoning": "Mentions FINRA Rule 2241 compliance for preventing insider trading"
+        }
+      ]
+    },
+    {
+      "question_id": "Q038",
+      "question": "What specific user activities are captured in Acme's audit logs?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "compliance_monitoring",
+      "expected_answer_type": "detailed_list",
+      "keywords": [
+        "audit logs",
+        "user activity",
+        "login",
+        "password changes",
+        "MFA"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_035",
+          "page": 17,
+          "section": "13.3 Key Logged Events Include - User Activity",
+          "relevance_score": 3,
+          "reasoning": "Lists user login success/failure, password changes, MFA enrollment, profile changes"
+        },
+        {
+          "chunk_id": "chunk_036",
+          "page": 18,
+          "section": "13.3 Comprehensive Audit Logs",
+          "relevance_score": 2,
+          "reasoning": "Provides context on overall audit logging capabilities"
+        }
+      ]
+    },
+    {
+      "question_id": "Q039",
+      "question": "What administrative actions are logged in the audit system?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "compliance_monitoring",
+      "expected_answer_type": "list",
+      "keywords": [
+        "administrative actions",
+        "audit logs",
+        "role changes",
+        "SSO configuration"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_035",
+          "page": "17-18",
+          "section": "13.3 Key Logged Events - Administrative Actions",
+          "relevance_score": 3,
+          "reasoning": "Lists changes to roles/permissions, security settings, compliance settings, integration approvals"
+        }
+      ]
+    },
+    {
+      "question_id": "Q040",
+      "question": "What are the four core principles of Acme's AI Ethics Framework?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_ethics",
+      "expected_answer_type": "list",
+      "keywords": [
+        "AI ethics",
+        "fairness",
+        "transparency",
+        "accountability",
+        "privacy"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_040",
+          "page": 18,
+          "section": "14.1 Acme's AI Ethics Framework",
+          "relevance_score": 3,
+          "reasoning": "Lists four principles: Fairness & Impartiality, Transparency & Explainability, Accountability & Human-in-the-Loop, Privacy & Security by Design"
+        }
+      ]
+    },
+    {
+      "question_id": "Q041",
+      "question": "Does Acme use customer message content to train its multi-tenant AI models?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "yes_no_with_policy",
+      "keywords": [
+        "training data",
+        "customer data",
+        "multi-tenant",
+        "privacy"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_039",
+          "page": 18,
+          "section": "14.2 AI Model Governance and Validation - Data Sourcing",
+          "relevance_score": 3,
+          "reasoning": "Explicitly states strict policy against using customer message/file content for multi-tenant model training"
+        },
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.4 AI and Data Governance",
+          "relevance_score": 2,
+          "reasoning": "Reinforces that customer data never used for training multi-tenant models"
+        }
+      ]
+    },
+    {
+      "question_id": "Q042",
+      "question": "What testing does Acme perform on AI models before deployment?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "list",
+      "keywords": [
+        "bias testing",
+        "red teaming",
+        "model validation"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_039",
+          "page": 18,
+          "section": "14.2 AI Model Governance and Validation",
+          "relevance_score": 3,
+          "reasoning": "Describes bias testing, AI red teaming exercises, and continuous monitoring"
+        }
+      ]
+    },
+    {
+      "question_id": "Q043",
+      "question": "What UEM platforms does Acme officially support for mobile device management?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "mobile_management",
+      "expected_answer_type": "list",
+      "keywords": [
+        "UEM",
+        "MDM",
+        "Microsoft Intune",
+        "VMware",
+        "MobileIron",
+        "Jamf"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_037",
+          "page": 19,
+          "section": "15.1 MDM & MAM Integration",
+          "relevance_score": 3,
+          "reasoning": "Lists four supported platforms: Microsoft Intune, VMware Workspace ONE, MobileIron, Jamf"
+        }
+      ]
+    },
+    {
+      "question_id": "Q044",
+      "question": "What is the difference between MDM and MAM in the context of Acme's mobile app?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "mobile_management",
+      "expected_answer_type": "comparison",
+      "keywords": [
+        "MDM",
+        "MAM",
+        "BYOD",
+        "containerization"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_037",
+          "page": 19,
+          "section": "15.1 MDM & MAM Integration",
+          "relevance_score": 3,
+          "reasoning": "Explains MDM manages entire device (corporate-owned) while MAM manages only app and data (BYOD with containerization)"
+        }
+      ]
+    },
+    {
+      "question_id": "Q045",
+      "question": "Can administrators prevent users from taking screenshots within the Acme mobile app?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "yes_no",
+      "keywords": [
+        "screenshots",
+        "screen capture",
+        "mobile security"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 19,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Table shows 'Prevent Screen Capture' control that disables screenshots/screen recordings"
+        }
+      ]
+    },
+    {
+      "question_id": "Q046",
+      "question": "What happens if a user tries to run the Acme app on a jailbroken or rooted device?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "specific_behavior",
+      "keywords": [
+        "jailbreak",
+        "root detection",
+        "compromised device"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 20,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Table shows 'Jailbreak/Root Detection' prevents app from running on compromised devices"
+        }
+      ]
+    },
+    {
+      "question_id": "Q047",
+      "question": "What scalability has Acme's platform been validated to support?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "scalability",
+      "expected_answer_type": "specific_metrics",
+      "keywords": [
+        "scalability",
+        "500000 users",
+        "load testing"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_041",
+          "page": 20,
+          "section": "16.1 Proven Scalability Metrics",
+          "relevance_score": 3,
+          "reasoning": "Lists validated capacities: 500K users per workspace, 100K members per channel, millions of messages per minute, billions of API calls monthly"
+        }
+      ]
+    },
+    {
+      "question_id": "Q048",
+      "question": "How does Acme optimize performance for globally distributed teams?",
+      "question_type": "summary",
+      "difficulty": "medium",
+      "topic_category": "performance",
+      "expected_answer_type": "technical_overview",
+      "keywords": [
+        "CDN",
+        "edge caching",
+        "global",
+        "latency"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_042",
+          "page": 20,
+          "section": "16.2 Global Performance Architecture",
+          "relevance_score": 3,
+          "reasoning": "Describes CDN for static assets, edge caching for API responses, and global data residency with optimized routing"
+        }
+      ]
+    },
+    {
+      "question_id": "Q049",
+      "question": "What accessibility standard does Acme conform to?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "accessibility",
+      "expected_answer_type": "standard_name",
+      "keywords": [
+        "WCAG",
+        "accessibility",
+        "Level AA"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_043",
+          "page": "20-21",
+          "section": "16.3 Commitment to Accessibility (WCAG 2.1)",
+          "relevance_score": 3,
+          "reasoning": "States conformance to WCAG 2.1 Level AA standard"
+        }
+      ]
+    },
+    {
+      "question_id": "Q050",
+      "question": "What screen readers are compatible with Acme's platform?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "accessibility",
+      "expected_answer_type": "list",
+      "keywords": [
+        "screen reader",
+        "JAWS",
+        "NVDA",
+        "VoiceOver"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_043",
+          "page": 21,
+          "section": "16.3 Core Accessibility Features - Screen Reader Support",
+          "relevance_score": 3,
+          "reasoning": "Lists compatible screen readers: JAWS, NVDA, VoiceOver"
+        }
+      ]
+    },
+    {
+      "question_id": "Q051",
+      "question": "What change management services does Acme's Professional Services team offer?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "professional_services",
+      "expected_answer_type": "list",
+      "keywords": [
+        "change management",
+        "adoption",
+        "training"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_044",
+          "page": 21,
+          "section": "17.1 Change Management & Adoption Services",
+          "relevance_score": 3,
+          "reasoning": "Lists four services: Stakeholder Analysis & Planning, Communications Strategy, Champion Program Development, Customized Training"
+        }
+      ]
+    },
+    {
+      "question_id": "Q052",
+      "question": "What is the Enterprise Customer Advisory Board (CAB)?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "customer_engagement",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "CAB",
+        "Customer Advisory Board",
+        "roadmap",
+        "feedback"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_044",
+          "page": "21-22",
+          "section": "17.2 Enterprise Customer Advisory Board (CAB)",
+          "relevance_score": 3,
+          "reasoning": "Explains CAB as forum for strategic customers to influence roadmap, provide feedback, and co-innovate"
+        }
+      ]
+    },
+    {
+      "question_id": "Q053",
+      "question": "What are the exclusions to Acme's 99.99% uptime SLA?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "sla",
+      "expected_answer_type": "list",
+      "keywords": [
+        "SLA exclusions",
+        "downtime",
+        "scheduled maintenance"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_045",
+          "page": 22,
+          "section": "17.3 Service Level Agreement (SLA) Breakdown - Exclusions",
+          "relevance_score": 3,
+          "reasoning": "Lists three exclusions: scheduled maintenance (48hrs notice), third-party integration failures, force majeure"
+        }
+      ]
+    },
+    {
+      "question_id": "Q054",
+      "question": "What happens if Acme doesn't meet its uptime SLA?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "sla",
+      "expected_answer_type": "remediation_process",
+      "keywords": [
+        "service credits",
+        "SLA",
+        "downtime"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_045",
+          "page": 22,
+          "section": "17.3 Service Level Agreement (SLA) Breakdown - Service Credits",
+          "relevance_score": 3,
+          "reasoning": "Describes service credits applied to next billing cycle as percentage of monthly fee based on downtime duration"
+        }
+      ]
+    },
+    {
+      "question_id": "Q055",
+      "question": "How many integrations are available in Acme's marketplace?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "integrations",
+      "expected_answer_type": "specific_number",
+      "keywords": [
+        "integrations",
+        "marketplace",
+        "2000"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_009",
+          "page": 6,
+          "section": "3.2 Enhanced Collaboration - Integrations Marketplace",
+          "relevance_score": 3,
+          "reasoning": "States over 2,000 pre-built integrations available"
+        }
+      ]
+    },
+    {
+      "question_id": "Q056",
+      "question": "What is Canvas in the Acme platform?",
+      "question_type": "reasoning",
+      "difficulty": "easy",
+      "topic_category": "platform_features",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Canvas",
+        "persistent space",
+        "knowledge base"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_009",
+          "page": 6,
+          "section": "3.2 Enhanced Collaboration - Canvas",
+          "relevance_score": 3,
+          "reasoning": "Describes Canvas as persistent collaborative space within channels/DMs for storing briefs, notes, checklists acting as knowledge base"
+        }
+      ]
+    },
+    {
+      "question_id": "Q057",
+      "question": "What are Huddles in Acme?",
+      "question_type": "reasoning",
+      "difficulty": "easy",
+      "topic_category": "communication_features",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Huddles",
+        "audio",
+        "video",
+        "spontaneous"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_008",
+          "page": 5,
+          "section": "3.1 Seamless Communication - Huddles",
+          "relevance_score": 3,
+          "reasoning": "Explains Huddles as lightweight audio/video calls for quick spontaneous discussions with screen sharing"
+        }
+      ]
+    },
+    {
+      "question_id": "Q058",
+      "question": "Can external partners or vendors access Acme channels?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "collaboration",
+      "expected_answer_type": "yes_no_with_details",
+      "keywords": [
+        "guest channels",
+        "shared channels",
+        "external collaboration"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_008",
+          "page": 5,
+          "section": "3.1 Seamless Communication - Channels",
+          "relevance_score": 3,
+          "reasoning": "States guest and shared channels allow secure collaboration with external partners and vendors"
+        }
+      ]
+    },
+    {
+      "question_id": "Q059",
+      "question": "What is the Workflow Builder and who can use it?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "automation",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Workflow Builder",
+        "no-code",
+        "automation"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_010",
+          "page": 6,
+          "section": "3.3 Productivity & Workflow Automation - Workflow Builder",
+          "relevance_score": 3,
+          "reasoning": "Describes as no-code tool empowering any user to automate routine tasks with example use cases"
+        }
+      ]
+    },
+    {
+      "question_id": "Q060",
+      "question": "What AI-powered summary features does Acme Intelligence provide?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_features",
+      "expected_answer_type": "list",
+      "keywords": [
+        "summaries",
+        "AI",
+        "Channel Summaries",
+        "What I Missed"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_011",
+          "page": "6-7",
+          "section": "4.1 AI-Powered Summaries & Recaps",
+          "relevance_score": 3,
+          "reasoning": "Lists three features: Channel Summaries, Thread Summaries, What I Missed daily digest"
+        }
+      ]
+    },
+    {
+      "question_id": "Q061",
+      "question": "How does Natural Language Search work in Acme?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "ai_features",
+      "expected_answer_type": "feature_explanation",
+      "keywords": [
+        "Natural Language Search",
+        "intent",
+        "context"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_012",
+          "page": 7,
+          "section": "4.2 Intelligent Search & Discovery - Natural Language Search",
+          "relevance_score": 3,
+          "reasoning": "Explains users can ask questions in plain English and Acme Intelligence understands intent and context"
+        }
+      ]
+    },
+    {
+      "question_id": "Q062",
+      "question": "What is the Expert Finder feature?",
+      "question_type": "reasoning",
+      "difficulty": "easy",
+      "topic_category": "ai_features",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Expert Finder",
+        "subject matter experts",
+        "conversations"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_012",
+          "page": 7,
+          "section": "4.2 Intelligent Search & Discovery - Expert Finder",
+          "relevance_score": 3,
+          "reasoning": "Describes automatic identification of subject matter experts based on conversations and shared files"
+        }
+      ]
+    },
+    {
+      "question_id": "Q063",
+      "question": "How does Acme handle unanswered questions in channels?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_features",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "unanswered questions",
+        "alerts",
+        "AI detection"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.3 Proactive Task & Action Item Detection - Unanswered Question Alerts",
+          "relevance_score": 3,
+          "reasoning": "Explains Acme flags questions not receiving replies after certain period to prevent items falling through cracks"
+        }
+      ]
+    },
+    {
+      "question_id": "Q064",
+      "question": "Are AI features affected by legal hold status?",
+      "question_type": "factual",
+      "difficulty": "hard",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "yes_with_explanation",
+      "keywords": [
+        "legal hold",
+        "compliance-aware AI",
+        "data integrity"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.4 AI and Data Governance - Compliance-Aware AI",
+          "relevance_score": 3,
+          "reasoning": "States if user is part of legal hold, their data is excluded from summarization models to maintain integrity"
+        }
+      ]
+    },
+    {
+      "question_id": "Q065",
+      "question": "How is enterprise customer data isolated in Acme's AI processing?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_security",
+      "expected_answer_type": "technical_details",
+      "keywords": [
+        "data isolation",
+        "single-tenant",
+        "AI processing"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.4 AI and Data Governance - Data Isolation",
+          "relevance_score": 3,
+          "reasoning": "States enterprise data processed in single-tenant isolated environments, never co-mingled with other customers"
+        }
+      ]
+    },
+    {
+      "question_id": "Q066",
+      "question": "Can administrators control which users have access to AI features?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "yes_with_details",
+      "keywords": [
+        "admin controls",
+        "AI features",
+        "per-user group"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_013",
+          "page": 7,
+          "section": "4.4 AI and Data Governance - Admin Controls",
+          "relevance_score": 3,
+          "reasoning": "States administrators have full control to enable/disable specific AI features organizationally or per-user group"
+        }
+      ]
+    },
+    {
+      "question_id": "Q067",
+      "question": "What is Acme's mission statement?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "company_info",
+      "expected_answer_type": "mission_statement",
+      "keywords": [
+        "mission",
+        "work-life",
+        "simpler",
+        "productive"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_004",
+          "page": 4,
+          "section": "2.1 Our Mission",
+          "relevance_score": 3,
+          "reasoning": "States Acme's mission is to make work-life simpler, more pleasant, and more productive"
+        }
+      ]
+    },
+    {
+      "question_id": "Q068",
+      "question": "When was Acme founded?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "company_info",
+      "expected_answer_type": "year",
+      "keywords": [
+        "founded",
+        "2018"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_004",
+          "page": 4,
+          "section": "2.2 The Acme Platform",
+          "relevance_score": 3,
+          "reasoning": "States Acme founded in 2018 by enterprise software veterans"
+        }
+      ]
+    },
+    {
+      "question_id": "Q069",
+      "question": "What are the four pillars of the Acme Enterprise offering?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "product_overview",
+      "expected_answer_type": "list",
+      "keywords": [
+        "four pillars",
+        "collaboration",
+        "security",
+        "compliance",
+        "productivity"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_003",
+          "page": 4,
+          "section": "1. Executive Summary",
+          "relevance_score": 3,
+          "reasoning": "Lists four pillars: Intuitive Collaboration, Uncompromising Security, Verifiable Compliance, Intelligent Productivity"
+        }
+      ]
+    },
+    {
+      "question_id": "Q070",
+      "question": "What support tiers does Acme offer?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "support",
+      "expected_answer_type": "list",
+      "keywords": [
+        "support tiers",
+        "Standard",
+        "Premium",
+        "TAM"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "10. Support & Professional Services - Support Tiers",
+          "relevance_score": 3,
+          "reasoning": "Lists three tiers: Standard Support (24/5), Premium Support (24/7/365 with 1-hour SLA), Technical Account Manager"
+        }
+      ]
+    },
+    {
+      "question_id": "Q071",
+      "question": "What is the response time SLA for urgent issues on the Premium Support plan?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "support",
+      "expected_answer_type": "time_duration",
+      "keywords": [
+        "Premium Support",
+        "response time",
+        "1 hour",
+        "urgent"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "10. Support & Professional Services - Premium Support",
+          "relevance_score": 3,
+          "reasoning": "Specifies 1-hour response time SLA for urgent issues on Enterprise Premium Support"
+        }
+      ]
+    },
+    {
+      "question_id": "Q072",
+      "question": "What services are included in Acme's onboarding and implementation offering?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "professional_services",
+      "expected_answer_type": "list",
+      "keywords": [
+        "onboarding",
+        "implementation",
+        "migration",
+        "training"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 14,
+          "section": "10. Onboarding & Implementation",
+          "relevance_score": 3,
+          "reasoning": "Lists four services: technical implementation/integration, data migration, custom workflow development, change management/training"
+        }
+      ]
+    },
+    {
+      "question_id": "Q073",
+      "question": "What types of files can Acme generate rich previews for?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "file_sharing",
+      "expected_answer_type": "list",
+      "keywords": [
+        "file previews",
+        "documents",
+        "spreadsheets",
+        "PDFs"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_009",
+          "page": "5-6",
+          "section": "3.2 Enhanced Collaboration - File Sharing & Previews",
+          "relevance_score": 3,
+          "reasoning": "Lists preview support for documents, spreadsheets, PDFs, and images"
+        }
+      ]
+    },
+    {
+      "question_id": "Q074",
+      "question": "What are Clips and what are they used for?",
+      "question_type": "reasoning",
+      "difficulty": "easy",
+      "topic_category": "communication_features",
+      "expected_answer_type": "feature_description",
+      "keywords": [
+        "Clips",
+        "audio",
+        "video messages",
+        "asynchronous"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_009",
+          "page": 5,
+          "section": "3.2 Enhanced Collaboration - Clips",
+          "relevance_score": 3,
+          "reasoning": "Describes Clips as recorded audio/video messages for updates, feedback, or explanations reducing meeting needs for distributed teams"
+        }
+      ]
+    },
+    {
+      "question_id": "Q075",
+      "question": "What cloud storage providers can integrate with Acme for file sharing?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "integrations",
+      "expected_answer_type": "list",
+      "keywords": [
+        "cloud storage",
+        "Google Drive",
+        "OneDrive",
+        "Dropbox"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_009",
+          "page": 5,
+          "section": "3.2 Enhanced Collaboration - File Sharing",
+          "relevance_score": 3,
+          "reasoning": "Lists Google Drive, OneDrive, Dropbox as cloud storage provider integrations"
+        }
+      ]
+    },
+    {
+      "question_id": "Q076",
+      "question": "What advanced search operators does Acme's Universal Search support?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "search_features",
+      "expected_answer_type": "list",
+      "keywords": [
+        "search operators",
+        "filter",
+        "date",
+        "user",
+        "file type"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_010",
+          "page": 6,
+          "section": "3.3 Productivity & Workflow Automation - Universal Search",
+          "relevance_score": 3,
+          "reasoning": "Mentions filtering capabilities by date, user, file type among others"
+        }
+      ]
+    },
+    {
+      "question_id": "Q077",
+      "question": "Can users customize their notification settings in Acme?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "productivity_features",
+      "expected_answer_type": "yes_with_details",
+      "keywords": [
+        "notifications",
+        "customizable",
+        "mute",
+        "keywords",
+        "do not disturb"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_010",
+          "page": 6,
+          "section": "3.3 Productivity & Workflow Automation - Customizable Notifications",
+          "relevance_score": 3,
+          "reasoning": "Describes granular notification settings including mute channels, keyword alerts, and do not disturb hours"
+        }
+      ]
+    },
+    {
+      "question_id": "Q078",
+      "question": "What is Acme's policy on vendor security reviews?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "supply_chain_security",
+      "expected_answer_type": "policy_description",
+      "keywords": [
+        "vendor security reviews",
+        "sub-processors",
+        "third-party"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_032",
+          "page": 16,
+          "section": "12.4 Software Supply Chain Security - Vendor Security Reviews",
+          "relevance_score": 3,
+          "reasoning": "States all third-party sub-processors and critical vendors undergo rigorous security and compliance review before onboarding"
+        }
+      ]
+    },
+    {
+      "question_id": "Q079",
+      "question": "Who oversees Acme's AI Ethics Framework?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "organizational_body",
+      "keywords": [
+        "AI Ethics Council",
+        "oversight",
+        "governance"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_040",
+          "page": 18,
+          "section": "14.1 Acme's AI Ethics Framework",
+          "relevance_score": 3,
+          "reasoning": "States framework overseen by cross-functional AI Ethics Council"
+        }
+      ]
+    },
+    {
+      "question_id": "Q080",
+      "question": "What does 'Accountability & Human-in-the-Loop' mean in Acme's AI ethics principles?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "ai_ethics",
+      "expected_answer_type": "conceptual_explanation",
+      "keywords": [
+        "accountability",
+        "human-in-the-loop",
+        "AI augment",
+        "override"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_040",
+          "page": 18,
+          "section": "14.1 Acme's AI Ethics Framework - Principle 3",
+          "relevance_score": 3,
+          "reasoning": "Explains AI should augment not replace human judgment, with mechanisms for feedback, override, and issue reporting"
+        }
+      ]
+    },
+    {
+      "question_id": "Q081",
+      "question": "How does Acme monitor AI model performance after deployment?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "ai_governance",
+      "expected_answer_type": "monitoring_approach",
+      "keywords": [
+        "continuous monitoring",
+        "model performance",
+        "data drift",
+        "user feedback"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_039",
+          "page": 18,
+          "section": "14.2 AI Model Governance and Validation - Continuous Monitoring",
+          "relevance_score": 3,
+          "reasoning": "Describes continuous monitoring of model performance, data drift, and user feedback post-deployment"
+        }
+      ]
+    },
+    {
+      "question_id": "Q082",
+      "question": "Can administrators block file downloads to local device storage on mobile?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "yes_with_details",
+      "keywords": [
+        "Control File Downloads",
+        "block downloads",
+        "mobile"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 19,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Table shows 'Control File Downloads' control can block downloads or restrict to approved corporate apps"
+        }
+      ]
+    },
+    {
+      "question_id": "Q083",
+      "question": "What happens when a remote wipe is triggered on a mobile device?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "process_description",
+      "keywords": [
+        "Remote Wipe",
+        "lost device",
+        "stolen",
+        "data deletion"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 19,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Table indicates Remote Wipe deletes all Acme data from application container if device lost/stolen/employee leaves"
+        }
+      ]
+    },
+    {
+      "question_id": "Q084",
+      "question": "Can users copy data from the Acme mobile app to other personal apps?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "mobile_security",
+      "expected_answer_type": "conditional_answer",
+      "keywords": [
+        "Block Copy/Paste",
+        "data exfiltration",
+        "clipboard"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_038",
+          "page": 19,
+          "section": "15.2 Mobile-Specific Security Controls",
+          "relevance_score": 3,
+          "reasoning": "Table shows 'Block Copy/Paste' control prevents copying data out of Acme app into unmanaged personal apps"
+        }
+      ]
+    },
+    {
+      "question_id": "Q085",
+      "question": "What is the maximum number of members validated for a single Acme channel?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "scalability",
+      "expected_answer_type": "specific_number",
+      "keywords": [
+        "channel",
+        "100000 members",
+        "scalability"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_041",
+          "page": 20,
+          "section": "16.1 Proven Scalability Metrics",
+          "relevance_score": 3,
+          "reasoning": "States individual channels validated to support over 100,000 members"
+        }
+      ]
+    },
+    {
+      "question_id": "Q086",
+      "question": "How many API calls does Acme process per month across its customer base?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "scalability",
+      "expected_answer_type": "order_of_magnitude",
+      "keywords": [
+        "API calls",
+        "billions",
+        "monthly"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_041",
+          "page": 20,
+          "section": "16.1 Proven Scalability Metrics",
+          "relevance_score": 3,
+          "reasoning": "States billions of API calls processed per month across customer base"
+        }
+      ]
+    },
+    {
+      "question_id": "Q087",
+      "question": "What is the search performance for archives containing billions of messages?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "performance",
+      "expected_answer_type": "performance_metric",
+      "keywords": [
+        "search performance",
+        "sub-second",
+        "billions of messages"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_041",
+          "page": 20,
+          "section": "16.1 Proven Scalability Metrics",
+          "relevance_score": 3,
+          "reasoning": "States sub-second search query performance across archives with billions of messages"
+        }
+      ]
+    },
+    {
+      "question_id": "Q088",
+      "question": "What is a VPAT and does Acme provide one?",
+      "question_type": "reasoning",
+      "difficulty": "hard",
+      "topic_category": "accessibility",
+      "expected_answer_type": "definition_and_confirmation",
+      "keywords": [
+        "VPAT",
+        "accessibility",
+        "Section 508"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_043",
+          "page": 21,
+          "section": "16.3 Commitment to Accessibility - VPAT Availability",
+          "relevance_score": 3,
+          "reasoning": "States Acme provides Voluntary Product Accessibility Template (VPAT) detailing conformance with Section 508"
+        }
+      ]
+    },
+    {
+      "question_id": "Q089",
+      "question": "Can users navigate Acme entirely using only a keyboard?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "accessibility",
+      "expected_answer_type": "yes_no",
+      "keywords": [
+        "keyboard navigation",
+        "accessibility"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_043",
+          "page": 21,
+          "section": "16.3 Core Accessibility Features - Full Keyboard Navigation",
+          "relevance_score": 3,
+          "reasoning": "States all platform functionality accessible using only keyboard"
+        }
+      ]
+    },
+    {
+      "question_id": "Q090",
+      "question": "What is a Champion Program in the context of Acme adoption?",
+      "question_type": "reasoning",
+      "difficulty": "medium",
+      "topic_category": "change_management",
+      "expected_answer_type": "program_description",
+      "keywords": [
+        "Champion Program",
+        "adoption",
+        "peer support",
+        "grassroots"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_044",
+          "page": 21,
+          "section": "17.1 Change Management & Adoption Services - Champion Program Development",
+          "relevance_score": 3,
+          "reasoning": "Describes helping identify, train, and empower internal Acme Champions for grassroots adoption and peer support"
+        }
+      ]
+    },
+    {
+      "question_id": "Q091",
+      "question": "What aspects can customers influence through the Enterprise CAB?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "customer_engagement",
+      "expected_answer_type": "list",
+      "keywords": [
+        "CAB",
+        "roadmap",
+        "feedback",
+        "co-innovate"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_044",
+          "page": "21-22",
+          "section": "17.2 Enterprise Customer Advisory Board (CAB)",
+          "relevance_score": 3,
+          "reasoning": "Lists three activities: share roadmap/strategy, gather feedback on enterprise needs, co-innovate and validate features"
+        }
+      ]
+    },
+    {
+      "question_id": "Q092",
+      "question": "How is 'uptime' defined in Acme's SLA?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "sla",
+      "expected_answer_type": "definition",
+      "keywords": [
+        "uptime definition",
+        "SLA",
+        "available services"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_045",
+          "page": 22,
+          "section": "17.3 SLA Breakdown - Definition of Uptime",
+          "relevance_score": 3,
+          "reasoning": "Defines uptime as percentage of total minutes in calendar month that core messaging, file sharing, and search services are available"
+        }
+      ]
+    },
+    {
+      "question_id": "Q093",
+      "question": "What is the notification period for scheduled maintenance?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "sla",
+      "expected_answer_type": "time_duration",
+      "keywords": [
+        "scheduled maintenance",
+        "48 hours",
+        "notice"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_045",
+          "page": 22,
+          "section": "17.3 SLA Breakdown - Exclusions",
+          "relevance_score": 3,
+          "reasoning": "States scheduled maintenance requires at least 48 hours prior notice"
+        }
+      ]
+    },
+    {
+      "question_id": "Q094",
+      "question": "What email addresses can be used to contact Acme sales and security teams?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "contact_info",
+      "expected_answer_type": "email_addresses",
+      "keywords": [
+        "contact",
+        "sales",
+        "security",
+        "email"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 14,
+          "section": "11. Contact Information",
+          "relevance_score": 3,
+          "reasoning": "Lists sales@acme-messaging.com and security@acme-messaging.com"
+        }
+      ]
+    },
+    {
+      "question_id": "Q095",
+      "question": "Is Acme a publicly traded or privately held company?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "company_info",
+      "expected_answer_type": "company_type",
+      "keywords": [
+        "privately held",
+        "venture capital"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "9.3 Our Enterprise Focus",
+          "relevance_score": 3,
+          "reasoning": "States Acme is privately held company backed by venture capital firms"
+        }
+      ]
+    },
+    {
+      "question_id": "Q096",
+      "question": "Does the security organization at Acme operate independently from the engineering team?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "organizational_structure",
+      "expected_answer_type": "yes_with_reasoning",
+      "keywords": [
+        "security organization",
+        "independent",
+        "objective oversight"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "9.2 Organizational Commitment to Security",
+          "relevance_score": 3,
+          "reasoning": "States security organization led by CSO operates independently from engineering to ensure objective oversight"
+        }
+      ]
+    },
+    {
+      "question_id": "Q097",
+      "question": "How often do Acme employees receive security awareness training?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "security_culture",
+      "expected_answer_type": "frequency",
+      "keywords": [
+        "security training",
+        "annual",
+        "mandatory"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "9.2 Organizational Commitment to Security",
+          "relevance_score": 3,
+          "reasoning": "States all employees undergo mandatory security training upon hiring and annually thereafter"
+        }
+      ]
+    },
+    {
+      "question_id": "Q098",
+      "question": "What are the responsibilities of Acme's security organization?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "security_organization",
+      "expected_answer_type": "list",
+      "keywords": [
+        "security responsibilities",
+        "architecture",
+        "incident response",
+        "compliance"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_028",
+          "page": 13,
+          "section": "9.2 Organizational Commitment to Security",
+          "relevance_score": 3,
+          "reasoning": "Lists four areas: Security Architecture & Engineering, Threat Intelligence & Incident Response, Risk Management & Compliance, Security Awareness Training"
+        }
+      ]
+    },
+    {
+      "question_id": "Q099",
+      "question": "Which SIEM platforms does Acme provide pre-built connectors for?",
+      "question_type": "factual",
+      "difficulty": "easy",
+      "topic_category": "siem_integration",
+      "expected_answer_type": "list",
+      "keywords": [
+        "SIEM",
+        "Splunk",
+        "QRadar",
+        "Microsoft Sentinel"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_036",
+          "page": 18,
+          "section": "13.3 SIEM Integration",
+          "relevance_score": 3,
+          "reasoning": "Explicitly lists Splunk, QRadar, and Microsoft Sentinel as SIEM platforms with pre-built connectors"
+        }
+      ]
+    },
+    {
+      "question_id": "Q100",
+      "question": "What standardized log formats does Acme support for SIEM integration?",
+      "question_type": "factual",
+      "difficulty": "medium",
+      "topic_category": "siem_integration",
+      "expected_answer_type": "list",
+      "keywords": [
+        "log formats",
+        "CEF",
+        "LEEF",
+        "standardized"
+      ],
+      "ground_truth": [
+        {
+          "chunk_id": "chunk_036",
+          "page": 18,
+          "section": "13.3 SIEM Integration",
+          "relevance_score": 3,
+          "reasoning": "States support for standardized formats CEF (Common Event Format) and LEEF (Log Event Extended Format)"
+        }
+      ]
+    }
+  ]
+}

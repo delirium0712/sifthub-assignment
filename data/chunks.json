@@ -1,0 +1,609 @@
+{
+  "metadata": {
+    "total_chunks": 46,
+    "chunk_strategy": "semantic_section_512_tokens",
+    "chunk_size": 512,
+    "chunk_overlap": 50,
+    "created_at": "2025-10-20T06:41:28.560056"
+  },
+  "chunks": [
+    {
+      "chunk_id": "chunk_000",
+      "content": "## Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration\n\n## Enterprise Data Overview\n\nDocument Version:\n\n4.1\n\nDate:\n\nOctober 26, 2023\n\nClassification:\n\nAcme Confidential\n\nFor: Prospective Enterprise Partners\n\nAbstract: This document provides a comprehensive overview of the Acme collaboration platform, detailing its features, enterprise-grade security architecture, compliance certifications, disaster recovery protocols, advanced AI capabilities, and corporate structure. It is intended to provide prospective enterprise clients with the necessary information to evaluate Acme as a mission-critical communication partner.\n\n## Table of Contents",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 166,
+      "char_count": 667,
+      "position": 0,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_001",
+      "content": "| 1.   | Executive Summary .................................................................................................... 3   | Executive Summary .................................................................................................... 3   |\n|------|----------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|\n| 2.   | Introduction to Acme .................................................................................................     | Introduction to Acme .................................................................................................     |\n|      | ○                                                                                                                          | 2.1 Our Mission                                                                                                            |\n|      | ○                                                                                                                          | 2.2 The Acme Platform: Redefining Enterprise Communication                                                                 |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 1,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_002",
+      "content": "| 3.   |                                                                                                                            |                                                                                                                            |\n| 4.   | Core Platform Features ............................................................................................        | Core Platform Features ............................................................................................        |\n|      | ○                                                                                                                          | 3.1 Seamless Communication                                                                                                 |\n|      | ○                                                                                                                          | 3.2 Enhanced Collaboration                                                                                                 |\n| 5.   |                                                                                                                            |                                                                                                                            |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 2,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_003",
+      "content": "| 6.   | Acme Intelligence: The Future of Work ...................................................................                  | Acme Intelligence: The Future of Work ...................................................................                  |\n|      | ○                                                                                                                          | 4.1 AI-Powered Summaries & Recaps                                                                                          |\n|      | ○                                                                                                                          | 4.2 Intelligent Search & Discovery                                                                                         |\n|      | ○                                                                                                                          | 4.3 Proactive Task & Action Item Detection                                                                                 |\n|      | ○                                                                                                                          | 4.4 AI and Data Governance                                                                                                 |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 3,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_004",
+      "content": "| 7.   |                                                                                                                            |                                                                                                                            |\n| 8.   | Enterprise-Grade Security ...................................................................................... 10        | Enterprise-Grade Security ...................................................................................... 10        |\n|      | ○                                                                                                                          | 5.1 Data Encryption                                                                                                        |\n|      | ○                                                                                                                          | 5.2 Identity and Access Management (IAM)                                                                                   |\n|      | ○                                                                                                                          | 5.3 Network and Infrastructure Security                                                                                    |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 4,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_005",
+      "content": "|      | ○                                                                                                                          | 5.4 Application Security & DevSecOps                                                                                       |\n| 9.   |                                                                                                                            |                                                                                                                            |\n| 10.  | Compliance and Data Governance ..........................................................................                  | Compliance and Data Governance ..........................................................................                  |\n|      | ○                                                                                                                          | 6.1 Global Certifications and Attestations                                                                                 |\n|      | ○                                                                                                                          | 6.2 Data Residency and Sovereignty                                                                                         |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 5,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_006",
+      "content": "|      | ○                                                                                                                          | 6.3 eDiscovery & Legal Hold                                                                                                |\n|      | ○                                                                                                                          | 6.4 Data Loss Prevention (DLP)                                                                                             |\n| 11.  |                                                                                                                            |                                                                                                                            |\n| 12.  | Reliability & Disaster Recovery ...............................................................................            | Reliability & Disaster Recovery ...............................................................................            |\n|      | ○                                                                                                                          | 7.1 High-Availability Architecture                                                                                         |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 6,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_007",
+      "content": "|      | ○                                                                                                                          | 7.2 Backup and Recovery Strategy                                                                                           |\n|      | ○                                                                                                                          | 7.3 Disaster Recovery (DR) Plan and Testing                                                                                |\n| 13.  |                                                                                                                            |                                                                                                                            |\n| 14.  | Platform Architecture & Integrations ....................................................................                  | Platform Architecture & Integrations ....................................................................                  |\n|      | 17 ○                                                                                                                       | 8.1 High-Level System Architecture                                                                                         |",
+      "section": "Acme Enterprise Platform: Secure, Intelligent, and Compliant Collaboration",
+      "token_count": 323,
+      "char_count": 1294,
+      "position": 7,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_008",
+      "content": "- 8.2 Robust API and Integration Ecosystem\n\n15.\n\n16. Company Overview &amp; Structure\n\n..............................................................................\n\n18\n\n- 9.1 Leadership Team\n\n- 9.2 Organizational Commitment to Security\n\n- 9.3 Our Enterprise Focus\n\n17.\n\n18. Support &amp; Professional Services\n\n............................................................................\n\n19\n\n19. Contact Information\n\n................................................................................................\n\n20\n\n## 1. Executive Summary\n\nIn the modern digital workplace, communication is the central nervous system of an organization. However, fragmented tools, security vulnerabilities, and information overload create significant friction, hindering productivity and introducing risk.\n\nAcme is an enterprise-first collaboration platform engineered to solve these challenges. We provide a unified, secure, and intelligent environment where teams can connect, collaborate, and innovate. Our platform is more than just a messaging app; it is a central hub for work, integrating seamlessly with the tools your organization already uses.\n\nThis document outlines the four pillars of the Acme Enterprise offering:",
+      "section": "15.",
+      "token_count": 304,
+      "char_count": 1217,
+      "position": 8,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_009",
+      "content": "This document outlines the four pillars of the Acme Enterprise offering:\n\n1. Intuitive Collaboration: A feature-rich suite of tools designed to make communication effortless and organized, from real-time messaging and video huddles to asynchronous threaded conversations and powerful workflow automation.\n2. Uncompromising Security: A multi-layered security architecture that protects your data at every stage. From end-to-end encryption options to granular access controls and proactive threat monitoring, security is embedded in our DNA.\n3. Verifiable Compliance: A commitment to meeting the world's most stringent regulatory standards, including SOC 2 Type II, ISO 27001, GDPR, and HIPAA. We provide the tools necessary for data governance, eDiscovery, and legal holds.\n4. Intelligent Productivity: Leveraging the power of our proprietary AI, \"Acme Intelligence,\" we transform communication data into actionable insights, automate routine tasks, and help users find the information they need, instantly.\n\nAcme is built for the scale, complexity, and security demands of the modern enterprise. We empower your workforce to be more productive while providing your IT and security teams with the control and visibility they require.\n\n## 2. Introduction to Acme\n\n## 2.1 Our Mission",
+      "section": "15.",
+      "token_count": 320,
+      "char_count": 1280,
+      "position": 9,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_010",
+      "content": "## 2. Introduction to Acme\n\n## 2.1 Our Mission\n\nAcme's mission is to make work-life simpler, more pleasant, and more productive. We believe that the right communication tool can break down silos, foster a culture of transparency, and unlock the collective intelligence of an organization. We are dedicated to building a platform that is not only powerful but also a joy to use.\n\n## 2.2 The Acme Platform: Redefining Enterprise Communication\n\nFounded in 2018 by a team of enterprise software veterans, Acme was built from the ground up to address the shortcomings of legacy communication systems and first-generation messaging apps. We recognized that enterprises need more than just chat; they need a resilient, governable, and intelligent platform that can serve as the digital headquarters for their entire operation.\n\nThe Acme Platform is a cloud-native solution that provides:",
+      "section": "2. Introduction to Acme",
+      "token_count": 220,
+      "char_count": 880,
+      "position": 10,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_011",
+      "content": "The Acme Platform is a cloud-native solution that provides:\n\n- A Single Source of Truth: Centralize conversations, files, and project history in a fully searchable archive.\n- A Hub for Integration: Connect all your essential business applications into a single interface, reducing context switching and improving efficiency.\n- A Secure Foundation: Operate with confidence, knowing your most sensitive conversations are protected by industry-leading security protocols.\n- An Engine for Automation: Automate routine processes and approvals with our intuitive Workflow Builder, freeing up employees to focus on high-value work.\n\n## 3. Core Platform Features\n\nThe Acme platform is designed to support all modes of communication and collaboration required by a dynamic enterprise.\n\n## 3.1 Seamless Communication",
+      "section": "2. Introduction to Acme",
+      "token_count": 201,
+      "char_count": 806,
+      "position": 11,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_012",
+      "content": "## 3.1 Seamless Communication\n\n- Channels: Organize conversations around projects, teams, or topics. Channels can be public for transparency or private for sensitive discussions. Guest and shared channels allow for secure collaboration with external partners and vendors.\n- Threads: Keep conversations focused and uncluttered by replying directly to messages. Threads make it easy to follow complex discussions without overwhelming the main channel view.\n- Direct Messages (DMs): For one-on-one or small group conversations, DMs provide a private and direct line of communication.\n- Huddles: Instantly start a lightweight audio or video call directly from any channel or DM. Huddles are perfect for quick, spontaneous discussions that are faster than typing but don't require a formal meeting. Screen sharing and multi-person participation are fully supported.\n- Rich Messaging: Communicate with clarity using features like @mentions, emoji reactions, rich text formatting, code snippets, and user status updates.\n\n## 3.2 Enhanced Collaboration",
+      "section": "3.1 Seamless Communication",
+      "token_count": 261,
+      "char_count": 1044,
+      "position": 12,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_013",
+      "content": "## 3.2 Enhanced Collaboration\n\n- File Sharing &amp; Previews: Securely share files from your local device or cloud storage providers (Google Drive, OneDrive, Dropbox, etc.). Acme generates rich previews for common file types, including documents, spreadsheets, PDFs, and images, allowing for collaboration without leaving the platform. All shared files are indexed for search.\n- Clips: Record and share short audio or video messages to provide updates, give feedback, or explain complex topics asynchronously. Clips reduce the need for meetings and cater to globally distributed teams.\n- Integrations Marketplace: Our extensive marketplace features over 2,000 pre-built integrations with leading SaaS applications like Jira, Salesforce, GitHub, Asana, and Workday. Receive notifications, take actions, and sync data across your entire toolchain.\n- Canvas: A persistent, collaborative space within every channel and DM. Use Canvas to store project briefs, meeting notes, checklists, and important links. It acts as a permanent knowledge base for the conversation, ensuring key information is always accessible.\n\n## 3.3 Productivity &amp; Workflow Automation",
+      "section": "3.2 Enhanced Collaboration",
+      "token_count": 289,
+      "char_count": 1156,
+      "position": 13,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_014",
+      "content": "## 3.3 Productivity &amp; Workflow Automation\n\n- Universal Search: Our powerful, unified search engine allows you to find messages, files, channels, and people instantly. Advanced search operators allow for filtering by date, user, file type, and more, ensuring you can pinpoint information even in a vast corporate archive.\n- Customizable Notifications: Take control of your focus time with granular notification settings. Mute channels, set keywords for alerts, and define \"do not disturb\" hours to minimize distractions.\n- Workflow Builder: A no-code tool that empowers any user to automate routine tasks and processes. Create custom workflows for things like:\n- Requesting IT support or HR approvals.\n- Onboarding new team members.\n- Triaging customer feedback from a dedicated channel.\n- Sending daily team stand-up reminders.\n- Reminders &amp; Saved Items: Never lose track of an important message or task. Set a reminder on any message to be notified at a later time, or save items to a personal list for easy access.\n\n## 4. Acme Intelligence: The Future of Work",
+      "section": "3.3 Productivity &amp; Workflow Automation",
+      "token_count": 267,
+      "char_count": 1069,
+      "position": 14,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_015",
+      "content": "## 4. Acme Intelligence: The Future of Work\n\nAcme Intelligence is our suite of proprietary AI and machine learning features designed to augment human capability, reduce information overload, and surface critical insights from your organization's conversational data. Our AI models are trained with security and privacy as a first principle, ensuring your data is never used for training multi-tenant models.\n\n## 4.1 AI-Powered Summaries &amp; Recaps\n\n- Channel Summaries: Get a high-level summary of the key discussions, decisions, and action items from any channel over a specific period (e.g., \"last 24 hours\"). This is invaluable for catching up after time off or quickly understanding the status of a project.\n- Thread Summaries: Instantly understand the outcome of a long, complex thread without reading every single reply.\n- \"What I Missed\": A personalized daily digest that highlights the most relevant conversations and direct mentions from your most important channels, ensuring you start your day informed.\n\n## 4.2 Intelligent Search &amp; Discovery",
+      "section": "4. Acme Intelligence: The Future of Work",
+      "token_count": 264,
+      "char_count": 1059,
+      "position": 15,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_016",
+      "content": "## 4.2 Intelligent Search &amp; Discovery\n\n- Natural Language Search: Go beyond keywords. Ask questions in plain English, such as \"What was the final decision on the Q4 marketing budget?\" or \"Find the design mockups from Sarah last week.\" Acme Intelligence understands intent and context to deliver highly relevant results.\n- Expert Finder: Automatically identifies subject matter experts within your organization based on their conversations and shared files. If you search for \"Project Titan security protocols,\" Acme can suggest the key people involved in that project.\n\n## 4.3 Proactive Task &amp; Action Item Detection\n\nAcme Intelligence scans conversations to identify potential tasks, questions, and commitments.\n\n- Action Item Suggestions: When a message like \"I'll send you the report by EOD tomorrow\" is posted, Acme can proactively suggest creating a reminder or a task for the user.\n- Unanswered Question Alerts: In busy channels, important questions can get missed. Acme can flag questions that have not received a reply after a certain period, ensuring nothing falls through the cracks.\n\n## 4.4 AI and Data Governance\n\nOur AI capabilities are built on a foundation of trust and control.",
+      "section": "4.2 Intelligent Search &amp; Discovery",
+      "token_count": 300,
+      "char_count": 1200,
+      "position": 16,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_017",
+      "content": "## 4.4 AI and Data Governance\n\nOur AI capabilities are built on a foundation of trust and control.\n\n- Compliance-Aware AI: All AI features respect the underlying data governance and compliance settings of your organization. For example, if a user is part of a legal hold, their data is excluded from summarization models to maintain data integrity.\n- Data Isolation: Enterprise customer data is processed in single-tenant, isolated environments. Your data is never co-mingled or used to train models for other customers. This is a core tenet of our security posture.\n- Admin Controls: Administrators have full control to enable or disable specific AI features on an organizational or per-user group basis.\n\n## 5. Enterprise-Grade Security\n\nSecurity is not a feature at Acme; it is the foundation upon which our platform is built. We employ a defense-in-depth strategy, layering multiple physical, technical, and administrative controls to protect customer data. Our security program is managed by a dedicated team under the direction of our Chief Security Officer (CSO).\n\n## 5.1 Data Encryption\n\nWe ensure the confidentiality and integrity of your data through robust encryption at every stage.",
+      "section": "4.4 AI and Data Governance",
+      "token_count": 298,
+      "char_count": 1194,
+      "position": 17,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_018",
+      "content": "## 5.1 Data Encryption\n\nWe ensure the confidentiality and integrity of your data through robust encryption at every stage.\n\n- Data in Transit: All data transmitted between Acme clients (web, desktop, mobile) and our servers is encrypted using TLS 1.3 with strong cipher suites. This protects against eavesdropping and man-in-the-middle attacks.\n- Data at Rest: All customer data, including messages, files, and database entries, is encrypted at rest on our servers using industry-standard AES-256 encryption. Encryption keys are managed using hardened, regularly rotated key management systems (KMS).\n- Enterprise Key Management (EKM): For maximum control, enterprise customers can use their own encryption keys, hosted in their own AWS KMS instance. This gives you auditable control over the keys that encrypt your data.\n\n## 5.2 Identity and Access Management (IAM)",
+      "section": "5.1 Data Encryption",
+      "token_count": 216,
+      "char_count": 866,
+      "position": 18,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_019",
+      "content": "## 5.2 Identity and Access Management (IAM)\n\n- Single Sign-On (SSO): Integrate with your existing identity provider (e.g., Okta, Azure AD, Ping Identity) via SAML 2.0 or OpenID Connect for centralized and secure user authentication.\n- Multi-Factor Authentication (MFA): Enforce MFA for all users to add a critical layer of security beyond passwords.\n- Role-Based Access Control (RBAC): Assign granular permissions to users and administrators. Define custom roles to control who can create channels, manage users, access compliance tools, or configure integrations.\n- SCIM Provisioning: Automate user lifecycle management. Automatically create, update, and deactivate user accounts in Acme as they are changed in your central identity provider.\n\n## 5.3 Network and Infrastructure Security",
+      "section": "5.2 Identity and Access Management (IAM)",
+      "token_count": 196,
+      "char_count": 787,
+      "position": 19,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_020",
+      "content": "## 5.3 Network and Infrastructure Security\n\n- Virtual Private Cloud (VPC): The Acme production environment is hosted within a logically isolated VPC on Amazon Web Services (AWS). Network access control lists (ACLs) and security groups are used to strictly control inbound and outbound traffic.\n- Web Application Firewall (WAF): We deploy a WAF to protect against common web application attacks such as SQL injection and cross-site scripting (XSS).\n- Intrusion Detection and Prevention Systems (IDS/IPS): Our networks are monitored 24/7 by advanced IDS/IPS to detect and block malicious activity in real-time.\n- DDoS Mitigation: We partner with leading providers to ensure our services are protected against large-scale Distributed Denial of Service attacks.\n\n## 5.4 Application Security &amp; DevSecOps",
+      "section": "5.3 Network and Infrastructure Security",
+      "token_count": 200,
+      "char_count": 802,
+      "position": 20,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_021",
+      "content": "## 5.4 Application Security &amp; DevSecOps\n\n- Secure Software Development Lifecycle (SDLC): Security is integrated into every phase of our development process, from design and threat modeling to code review and automated security testing (SAST/DAST).\n- Third-Party Penetration Testing: We engage independent, CREST-certified security firms to conduct annual penetration tests of our platform and infrastructure. Summaries of these reports are available to enterprise customers upon request.\n- Vulnerability Management: We have a formal vulnerability management program that includes regular scanning, risk assessment, and a commitment to patching critical vulnerabilities within defined SLAs.\n- Bug Bounty Program: We run a private bug bounty program to leverage the global security research community to identify and report potential vulnerabilities.\n\n## 5.5 Physical Security of Data Centers\n\nAcme leverages the world-class physical security of our cloud provider, AWS. Their data centers are highly secure facilities with multiple layers of protection, including:\n\n- 24/7 security staff and video surveillance.\n- Biometric access controls.\n- Redundant power, cooling, and networking.\n- Regular audits and certifications (ISO 27001, SOC 1/2/3).",
+      "section": "5.4 Application Security &amp; DevSecOps",
+      "token_count": 311,
+      "char_count": 1247,
+      "position": 21,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_022",
+      "content": "Access to these facilities is strictly limited to authorized personnel, and our infrastructure is deployed in a way that ensures no single point of failure.\n\n## 6. Compliance and Data Governance\n\nAcme is committed to helping our customers meet their complex regulatory and data governance obligations.\n\n## 6.1 Global Certifications and Attestations\n\nAcme maintains a comprehensive portfolio of third-party certifications and attestations to provide independent validation of our security and compliance controls. These include:\n\n- SOC 2 Type II &amp; SOC 3: Reports on Security, Availability, and Confidentiality trust service criteria.\n- ISO/IEC 27001: The international standard for information security management systems (ISMS).\n- ISO/IEC 27017 &amp; 27018: Standards for cloud security and the protection of personally identifiable information (PII).\n- GDPR Compliant: We provide tools and contractual commitments to help customers meet their GDPR obligations.\n- HIPAA: Acme can be configured to support HIPAA compliance, and we will sign a Business Associate Agreement (BAA) for healthcare customers.\n- FedRAMP Moderate (In-Process): Demonstrating our commitment to serving the U.S. public sector.\n\n## 6.2 Data Residency and Sovereignty",
+      "section": "6. Compliance and Data Governance",
+      "token_count": 310,
+      "char_count": 1242,
+      "position": 22,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_023",
+      "content": "## 6.2 Data Residency and Sovereignty\n\nWe understand that data location is critical for many organizations. Acme offers data residency, allowing customers to select the geographic region (e.g., United States, European Union, Australia) where their primary data, including messages and files, is stored at rest.\n\n## 6.3 eDiscovery &amp; Legal Hold\n\nOur platform provides robust tools for legal and compliance teams:\n\n- eDiscovery API: A dedicated, secure API allows integration with third-party eDiscovery tools (e.g., Smarsh, Global Relay) to search, collect, and export relevant communication data.\n- Legal Hold: Place a custodian-based legal hold on users. This preserves all of their messages and files, even if they attempt to delete them, ensuring data is available for litigation or investigation. This process is invisible to the end-user.\n\n## 6.4 Data Loss Prevention (DLP)\n\nAcme helps prevent the inadvertent or malicious exfiltration of sensitive data.",
+      "section": "6.2 Data Residency and Sovereignty",
+      "token_count": 240,
+      "char_count": 962,
+      "position": 23,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_024",
+      "content": "## 6.4 Data Loss Prevention (DLP)\n\nAcme helps prevent the inadvertent or malicious exfiltration of sensitive data.\n\n- DLP Integration: Our APIs allow for integration with leading Cloud Access Security Broker (CASB) and DLP solutions. These tools can monitor messages and files in real-time for sensitive content (e.g., credit card numbers, social security numbers, confidential keywords) and take automated action, such as redacting the message or alerting an administrator.\n- Granular File Sharing Controls: Administrators can set policies to restrict file sharing from unmanaged devices or block the upload/download of specific file types.\n\n## 7. Reliability &amp; Disaster Recovery\n\nAcme is architected for enterprise-grade resilience and availability, ensuring that your organization's communication hub is always online. We commit to a 99.99% uptime SLA for our Enterprise plan customers.\n\n## 7.1 High-Availability Architecture",
+      "section": "6.4 Data Loss Prevention (DLP)",
+      "token_count": 233,
+      "char_count": 932,
+      "position": 24,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_025",
+      "content": "## 7.1 High-Availability Architecture\n\n- Multi-Availability Zone (AZ) Deployment: Our core services are deployed across multiple, physically distinct Availability Zones within a single geographic region. If one AZ fails, traffic is automatically and seamlessly rerouted to the healthy AZs with no user impact.\n- Redundancy at Every Layer: We employ redundancy for all critical components, including application servers, databases, load balancers, and caching layers.\n- Automated Health Checks &amp; Failover: Automated systems constantly monitor the health of all services and trigger failover procedures without manual intervention.\n\n## 7.2 Backup and Recovery Strategy\n\nWe have a comprehensive backup strategy to protect against data loss.\n\n- Continuous Data Protection: Production databases are backed up continuously, allowing for point-in-time recovery.\n- Immutable Backups: All backups are stored in a separate, access-controlled environment and are immutable, meaning they cannot be altered or deleted for a defined retention period.\n- Recovery Point Objective (RPO): Our target RPO is 15 minutes . This means in the event of a major failure, no more than 15 minutes of data would be lost.\n- Recovery Time Objective (RTO): Our target RTO is 4 hours . This is the maximum time it would take to restore service in the event of a complete regional disaster.",
+      "section": "7.1 High-Availability Architecture",
+      "token_count": 340,
+      "char_count": 1361,
+      "position": 25,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_026",
+      "content": "## 7.3 Disaster Recovery (DR) Plan and Testing\n\nAcme maintains a formal Disaster Recovery plan that details the procedures for recovering service in the event of a catastrophic failure of an entire geographic region.\n\n- Multi-Region DR: While our primary infrastructure is multi-AZ, we maintain a warm standby DR site in a separate geographic region. Customer data is asynchronously replicated to this DR site.\n- Annual DR Testing: The entire DR plan is tested at least annually. This test involves a full failover of production services to the DR site to validate our procedures, tooling, and RTO/RPO targets. A summary of the DR test results can be made available to enterprise customers.\n- Incident Response Team: We have a dedicated, 24/7 on-call incident response team trained to manage and resolve service disruptions.\n\n## 8. Platform Architecture &amp; Integrations\n\n## 8.1 High-Level System Architecture\n\nThe Acme platform is built on a modern, microservices-based architecture hosted on AWS. This design provides scalability, resilience, and the ability to innovate rapidly.\n\n[Placeholder for a high-level architectural diagram showing clients, load balancers, microservices, databases, and integrations.]",
+      "section": "7.3 Disaster Recovery (DR) Plan and Testing",
+      "token_count": 303,
+      "char_count": 1214,
+      "position": 26,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_027",
+      "content": "[Placeholder for a high-level architectural diagram showing clients, load balancers, microservices, databases, and integrations.]\n\n- Client Layer: Web, Desktop, and Mobile applications.\n- Edge Layer: Load Balancers, WAF, and API Gateway.\n- Service Layer: A suite of microservices handling specific functions (messaging, search, files, AI, etc.).\n- Data Layer: A combination of relational and NoSQL databases, object storage, and caching systems, all designed for high performance and scale.\n\n## 8.2 Robust API and Integration Ecosystem\n\nWe believe in an open and extensible platform. Our comprehensive set of APIs allows for deep integration into your existing business processes.\n\n- Web API: A full-featured RESTful API that allows you to build custom applications and scripts that can post messages, manage users, create channels, and more.\n- Events API: A real-time, event-driven API that pushes data to your applications as things happen in Acme (e.g., a new message is posted, a user joins a channel).\n- Workflow Builder API: Integrate your own internal tools as custom steps within the no-code Workflow Builder, allowing non-technical users to create powerful, cross-system automations.\n\n## 9. Company Overview &amp; Structure\n\n## 9.1 Leadership Team\n\nAcme is led by a team of seasoned executives with deep experience in enterprise software, cloud computing, and cybersecurity.",
+      "section": "7.3 Disaster Recovery (DR) Plan and Testing",
+      "token_count": 345,
+      "char_count": 1383,
+      "position": 27,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_028",
+      "content": "Acme is led by a team of seasoned executives with deep experience in enterprise software, cloud computing, and cybersecurity.\n\n- Jane Doe, Chief Executive Officer\n- John Smith, Chief Technology Officer\n- Priya Singh, Chief Product Officer\n- Robert Chen, Chief Security Officer (CSO)\n- Emily White, Chief Financial Officer\n\n## 9.2 Organizational Commitment to Security\n\nSecurity is a board-level priority at Acme. Our organizational structure reflects this commitment. The security organization, led by our CSO, operates independently from the engineering team to ensure objective oversight and governance. This team is responsible for:\n\n- Security Architecture &amp; Engineering\n- Threat Intelligence &amp; Incident Response\n- Risk Management &amp; Compliance\n- Security Awareness Training for all employees\n\nAll Acme employees undergo mandatory security training upon hiring and annually thereafter.\n\n## 9.3 Our Enterprise Focus\n\nAcme is a privately held company with a long-term vision. We are backed by leading venture capital firms who share our focus on building a sustainable, enterprise-focused business. Our product roadmap and engineering priorities are driven by the needs of our largest and most complex customers.\n\n## 10. Support &amp; Professional Services\n\nWe view our customers as partners and are invested in their success.\n\n## Support Tiers",
+      "section": "7.3 Disaster Recovery (DR) Plan and Testing",
+      "token_count": 339,
+      "char_count": 1357,
+      "position": 28,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_029",
+      "content": "## 10. Support &amp; Professional Services\n\nWe view our customers as partners and are invested in their success.\n\n## Support Tiers\n\n- Standard Support: 24/5 support via email and in-app ticketing.\n- Premium Support (Enterprise Plan): 24/7/365 support with a 1-hour response time SLA for urgent issues. Includes phone support and a dedicated support manager.\n- Technical Account Manager (TAM): For our largest customers, a dedicated TAM provides proactive guidance, strategic planning, and serves as a single point of contact within Acme.\n\n## Onboarding &amp; Implementation\n\nOur Professional Services team ensures a smooth and successful deployment of Acme within your organization. Services include:\n\n- Technical implementation and integration support.\n- Data migration from legacy systems.\n- Custom workflow development.\n- Change management and end-user training programs.\n\n## 11. Contact Information\n\nThank you for considering Acme as your enterprise collaboration partner. For further information, a personalized demo, or to discuss your specific requirements, please contact our sales team.\n\nWebsite:\n\nwww.acme-messaging.com\n\nSales Inquiries:\n\nsales@acme-messaging.com\n\nSecurity Inquiries:\n\nsecurity@acme-messaging.com\n\n© 2023 Acme Corporation. All rights reserved. This document is Acme Confidential.\n\n## 12. Advanced Security &amp; Threat Management",
+      "section": "10. Support &amp; Professional Services",
+      "token_count": 339,
+      "char_count": 1356,
+      "position": 29,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_030",
+      "content": "© 2023 Acme Corporation. All rights reserved. This document is Acme Confidential.\n\n## 12. Advanced Security &amp; Threat Management\n\nBeyond the foundational security controls outlined previously, Acme employs a proactive and modern security posture designed to address the evolving threat landscape.\n\n## 12.1 Zero Trust Architecture Philosophy\n\nAcme's infrastructure and application architecture are guided by a Zero Trust philosophy. This means we do not automatically trust any user or service, whether internal or external to our network. Every access request is authenticated, authorized, and encrypted before being granted.\n\nKey principles of our Zero Trust implementation include:\n\n- Identity as the Perimeter: Access controls are based on verified user and device identity, not network location.\n- Least Privilege Access: Services and employees are granted the absolute minimum level of access required to perform their function.\n- Micro-segmentation: Our production network is segmented into smaller, isolated zones. A compromise in one zone is contained and cannot easily spread to others.\n- Continuous Verification: We continuously monitor and validate user and device state, revoking access if anomalous behavior is detected.\n\n## 12.2 Proactive Threat Intelligence Program",
+      "section": "12. Advanced Security &amp; Threat Management",
+      "token_count": 320,
+      "char_count": 1283,
+      "position": 30,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_031",
+      "content": "## 12.2 Proactive Threat Intelligence Program\n\nOur security team operates a proactive threat intelligence program to anticipate and defend against emerging threats. This program leverages multiple sources:\n\n- Open-Source Intelligence (OSINT): Monitoring of public forums and security research communities.\n- Commercial Threat Feeds: Subscriptions to leading cybersecurity intelligence providers for indicators of compromise (IoCs) and threat actor tactics.\n- Information Sharing and Analysis Centers (ISACs): Participation in industry-specific ISACs to share and receive threat information.\n\nIntelligence gathered is used to enrich our security monitoring, create new detection rules in our SIEM, and inform our defensive strategies.\n\n## 12.3 Incident Response Lifecycle\n\nAcme maintains a formal, documented Incident Response (IR) plan that is tested regularly through tabletop exercises and simulations. Our 24/7 Security Operations Center (SOC) follows a standardized IR lifecycle based on the NIST framework:",
+      "section": "12.2 Proactive Threat Intelligence Program",
+      "token_count": 252,
+      "char_count": 1011,
+      "position": 31,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_032",
+      "content": "| Phase                  | Description                                                                                                                       |\n|------------------------|-----------------------------------------------------------------------------------------------------------------------------------|\n| Preparation            | Maintaining trained personnel, up-to-date playbooks, and necessary security tooling.                                              |\n| Detection & Analysis   | 24/7 monitoring of logs and alerts from our SIEM, IDS/IPS, and other security tools to identify and validate potential incidents. |\n| Containment            | Isolating affected systems from the production network to prevent further damage or data exfiltration.                            |\n| Eradication            | Identifying and eliminating the root cause of the incident, such as patching a vulnerability or removing malware.                 |\n| Recovery               | Safely restoring affected systems to production and verifying normal operation.                                                   |\n| Post-Incident Activity | Conducting a root cause analysis (RCA), documenting lessons learned, and implementing improvements to prevent recurrence.         |",
+      "section": "12.2 Proactive Threat Intelligence Program",
+      "token_count": 317,
+      "char_count": 1271,
+      "position": 32,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_033",
+      "content": "Enterprise customers will be notified of any security incident impacting their data in accordance with our contractual obligations and applicable regulations.\n\n## 12.4 Software Supply Chain Security (SBOM)\n\nWe recognize that securing our own code is not enough. Acme has a robust program to secure our software supply chain:\n\n- Dependency Scanning: All third-party libraries and dependencies are automatically scanned for known vulnerabilities (CVEs) as part of our CI/CD pipeline. Builds will fail if critical vulnerabilities are detected.\n- Software Bill of Materials (SBOM): We maintain a dynamic SBOM for our platform. This provides a complete inventory of all software components, enabling rapid impact analysis and response in the event of a new vulnerability disclosure (e.g., Log4j).\n- Vendor Security Reviews: All third-party sub-processors and critical software vendors undergo a rigorous security and compliance review before being onboarded.\n\n## 13. Advanced Data Governance &amp; Control\n\nAcme provides enterprise administrators with powerful, granular tools to enforce their specific corporate and regulatory data handling policies.\n\n## 13.1 Customizable Data Retention Policies\n\nBeyond simple message archives, Acme allows for the creation of highly specific data retention policies to meet legal, regulatory, and business requirements.",
+      "section": "12.4 Software Supply Chain Security (SBOM)",
+      "token_count": 337,
+      "char_count": 1351,
+      "position": 33,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_034",
+      "content": "- Global Policy: Set a default retention policy for the entire organization (e.g., \"retain all data for 7 years\").\n- Granular Policies: Define custom policies for specific channels or user groups. For example, a channel dedicated to a sensitive M&amp;A project can have its data set to be permanently deleted 30 days after the project concludes, while data in an HR-related channel can be retained for a longer, specific period.\n- Policy Actions: Policies can be configured to either:\n- Retain data: Keep data for a specified period, overriding user deletion attempts.\n\n●\n\nAll retention policy configurations and actions are fully auditable.\n\n## 13.2 Ethical Walls &amp; Information Barriers\n\nFor organizations in finance, legal, and other regulated industries, Acme provides an Information Barriers feature (also known as Ethical Walls). This allows compliance administrators to prevent specific groups of users from communicating with each other when a conflict of interest exists.\n\nWhen an Information Barrier policy is active between two groups (e.g., an M&amp;A advisory team and a trading desk):\n\n- Users in one group cannot initiate a Direct Message with users in the other group.\n- Users cannot be added to the same private channel.\n- Users from one group will not see users from the other group in search results or @mentions.",
+      "section": "12.4 Software Supply Chain Security (SBOM)",
+      "token_count": 333,
+      "char_count": 1335,
+      "position": 34,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_035",
+      "content": "This feature is critical for preventing insider trading and adhering to regulations like FINRA Rule 2241.\n\n## 13.3 Comprehensive Audit Logs for SIEM Integration\n\nAcme provides detailed, human-readable audit logs that capture a wide range of activities within your enterprise instance. These logs are essential for security investigations, compliance audits, and internal monitoring.\n\n## Key Logged Events Include:\n\n- User Activity: User login success/failure, password changes, MFA enrollment, profile changes.\n- Administrative Actions: Changes to user roles/permissions, security settings (e.g., SSO configuration), compliance settings (e.g., retention policy changes), and integration approvals.\n- Channel &amp; File Activity: Channel creation/deletion/archiving, user joins/leaves, file uploads/downloads, changes to public/private status.\n- Access &amp; Export: Activity from eDiscovery tools, legal hold actions, and data exports.\n\n## Integration and Access:\n\n- Audit Log API: All audit events are accessible via a dedicated, secure API.\n- SIEM Integration: We provide pre-built connectors and support standardized formats (e.g., CEF, LEEF) for seamless integration with major Security Information and Event Management (SIEM) platforms like Splunk, QRadar, and Microsoft Sentinel. This\n- Delete data: Automatically and permanently delete data after a specified period.",
+      "section": "13.3 Comprehensive Audit Logs for SIEM Integration",
+      "token_count": 343,
+      "char_count": 1373,
+      "position": 35,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_036",
+      "content": "allows your security team to correlate Acme activity with data from other systems in a single pane of glass.\n\n## 14. Responsible AI &amp; Model Governance\n\nAs AI becomes integral to the Acme platform, we are committed to its ethical and responsible development and deployment. Our approach is built on transparency, accountability, and control.\n\n## 14.1 Acme's AI Ethics Framework\n\nThe development of all Acme Intelligence features is governed by a strict internal AI Ethics Framework. This framework is overseen by our cross-functional AI Ethics Council and is based on four core principles:",
+      "section": "14. Responsible AI &amp; Model Governance",
+      "token_count": 148,
+      "char_count": 592,
+      "position": 36,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_037",
+      "content": "1. Fairness &amp; Impartiality: We actively work to identify and mitigate harmful biases in our training data and models to ensure our AI features perform equitably for all users, regardless of demographic background.\n2. Transparency &amp; Explainability: We strive to be transparent about how our AI features work. Where possible, we provide users with insight into why an AI-driven suggestion or summary was generated.\n3. Accountability &amp; Human-in-the-Loop: We believe AI should augment, not replace, human judgment. Our systems are designed to keep humans in control, with clear mechanisms for users to provide feedback, override suggestions, and report issues.\n4. Privacy &amp; Security by Design: As detailed in Section 4.4, our AI systems are built with privacy as a foundational requirement. We use techniques like data minimization and single-tenant processing to protect customer data.\n\n## 14.2 AI Model Governance and Validation\n\nOur machine learning models undergo a rigorous governance and validation lifecycle before being deployed to production.",
+      "section": "14. Responsible AI &amp; Model Governance",
+      "token_count": 265,
+      "char_count": 1063,
+      "position": 37,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_038",
+      "content": "Our machine learning models undergo a rigorous governance and validation lifecycle before being deployed to production.\n\n- Data Sourcing: As stated previously, we have a strict policy against using any customer's message or file content to train our global, multi-tenant AI models. Models are trained on anonymized, aggregated usage data or on publicly available and permissively licensed datasets.\n- Bias Testing &amp; Red Teaming: Before release, models are subjected to extensive testing to detect and mitigate performance disparities across different user groups. Our security team also conducts \"AI red teaming\" exercises to identify potential ways the models could be abused or manipulated.\n- Continuous Monitoring: Once in production, we continuously monitor model performance, data drift, and user feedback to ensure the models continue to operate as intended and to identify areas for improvement.\n\n## 15. Mobile Enterprise Management\n\nAcme provides a secure and manageable mobile experience, giving IT administrators the controls they need to protect corporate data on both corporate-owned and employee-owned (BYOD) devices.\n\n## 15.1 MDM &amp; MAM Integration\n\nThe Acme mobile application for iOS and Android is fully compatible with leading Unified Endpoint Management (UEM) solutions, supporting both Mobile Device Management (MDM) and Mobile Application Management (MAM) policies.",
+      "section": "14. Responsible AI &amp; Model Governance",
+      "token_count": 348,
+      "char_count": 1393,
+      "position": 38,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_039",
+      "content": "- MDM: For corporate-owned devices, administrators can use their MDM solution to deploy, configure, and secure the entire device, including the Acme app.\n- MAM (App Protection Policies): For BYOD scenarios, MAM allows administrators to apply security controls specifically to the Acme application and its data, without managing the user's entire personal device. This \"containerization\" approach protects corporate data while respecting employee privacy.\n\nWe officially support and test against major UEM platforms, including:\n\n- Microsoft Intune\n- VMware Workspace ONE\n- MobileIron\n- Jamf\n\n## 15.2 Mobile-Specific Security Controls\n\nThrough your UEM provider, you can enforce a wide range of granular security policies on the Acme mobile app:",
+      "section": "14. Responsible AI &amp; Model Governance",
+      "token_count": 185,
+      "char_count": 743,
+      "position": 39,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_040",
+      "content": "Through your UEM provider, you can enforce a wide range of granular security policies on the Acme mobile app:\n\n| Control                      | Description                                                                                                                    |\n|------------------------------|--------------------------------------------------------------------------------------------------------------------------------|\n| Enforce App PIN / Biometrics | Require a PIN or biometric authentication (Face ID, fingerprint) to open the Acme app.                                         |\n| Block Copy/Paste             | Prevent users from copying data out of the Acme app and pasting it into unmanaged personal apps.                               |\n| Control File Downloads       | Block users from downloading files to the local device storage or restrict saving to approved corporate apps (e.g., OneDrive). |\n| Prevent Screen Capture       | Disable the ability for users to take screenshots or screen recordings of conversations within the Acme app.                   |\n| Remote Wipe                  | Remotely delete all Acme data from the application container if a device is lost, stolen, or the employee leaves the company.  |\n\nPrevent the Acme app from running on compromised (jailbroken or rooted) devices.\n\n## 16. Platform Scalability &amp; Accessibility",
+      "section": "14. Responsible AI &amp; Model Governance",
+      "token_count": 343,
+      "char_count": 1375,
+      "position": 40,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_041",
+      "content": "Prevent the Acme app from running on compromised (jailbroken or rooted) devices.\n\n## 16. Platform Scalability &amp; Accessibility\n\nAcme is engineered to perform at the scale of the world's largest organizations and is designed to be usable by everyone.\n\n## 16.1 Proven Scalability Metrics\n\nOur horizontally scalable, microservices-based architecture has been battle-tested and load-tested to handle extreme workloads. While we do not impose hard limits, the platform has been validated to support:\n\n- Workspaces: Single instances with over 500,000 active users.\n- Channels: Individual channels with over 100,000 members.\n- Throughput: Sustained throughput of millions of messages per minute during peak load tests.\n- API Calls: Billions of API calls processed per month across our customer base.\n- Search: Sub-second search query performance across archives containing billions of messages.\n\n## 16.2 Global Performance Architecture\n\nTo ensure a fast and responsive experience for globally distributed teams, Acme employs a multi-faceted performance architecture:",
+      "section": "16. Platform Scalability &amp; Accessibility",
+      "token_count": 265,
+      "char_count": 1062,
+      "position": 41,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_042",
+      "content": "To ensure a fast and responsive experience for globally distributed teams, Acme employs a multi-faceted performance architecture:\n\n- Content Delivery Network (CDN): Static assets and user-uploaded files are served from a global CDN, with edge nodes located in dozens of countries. This ensures that files are downloaded from a location geographically close to the user, reducing latency.\n- Edge Caching: We utilize edge caching for frequently accessed API responses, further reducing latency for our real-time services.\n- Global Data Residency: As mentioned in Section 6.2, customers can choose their primary data storage region. Our architecture ensures that while data remains resident in the chosen region, our global network optimizes the path for users connecting from anywhere in the world.\n\n## 16.3 Commitment to Accessibility (WCAG 2.1)\n\nAcme is committed to ensuring our platform is accessible and usable by people with disabilities, including those who use assistive technologies.",
+      "section": "16. Platform Scalability &amp; Accessibility",
+      "token_count": 247,
+      "char_count": 990,
+      "position": 42,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_043",
+      "content": "Acme is committed to ensuring our platform is accessible and usable by people with disabilities, including those who use assistive technologies.\n\n- Design Standard: We design and build our products to conform to the Web Content Accessibility Guidelines (WCAG) 2.1 Level AA .\n- VPAT Availability: We provide a Voluntary Product Accessibility Template (VPAT) that details our conformance with accessibility standards, including Section 508 of the U.S. Rehabilitation Act.\n- Core Accessibility Features:\n- Full Keyboard Navigation: All platform functionality is accessible using only a keyboard.\n- Screen Reader Support: Our applications are compatible with popular screen readers like JAWS, NVDA, and VoiceOver. We use proper semantic HTML and ARIA labels to ensure a clear and navigable experience.\n- Sufficient Color Contrast: We adhere to WCAG contrast ratio requirements for text and graphical elements.\n- Resizable Text &amp; Scalable UI: Users can resize text and zoom the interface without loss of content or functionality.\n\n●\n\nAccessibility is an ongoing effort, integrated into our design and development lifecycle.\n\n## 17. Enterprise Partnership &amp; Success\n\nWe believe that our success is intrinsically linked to our customers' success. We go beyond a simple vendor relationship to act as a strategic partner in your collaboration journey.",
+      "section": "16. Platform Scalability &amp; Accessibility",
+      "token_count": 337,
+      "char_count": 1350,
+      "position": 43,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_044",
+      "content": "## 17.1 Change Management &amp; Adoption Services\n\nDeploying a new communication platform is a significant organizational change. Our Professional Services team offers dedicated Change Management and Adoption programs to ensure a successful rollout and maximize your ROI. These services include:\n\n- Stakeholder Analysis &amp; Planning: Working with your team to identify key stakeholders, define success metrics, and build a comprehensive launch plan.\n- Communications Strategy: Providing templates and guidance for internal marketing campaigns, executive announcements, and ongoing user communications.\n- Champion Program Development: Helping you identify, train, and empower a network of internal \"Acme Champions\" to drive grassroots adoption and provide peer support.\n- Customized Training: Delivering role-based training sessions for end-users, managers, and administrators.\n\n## 17.2 Enterprise Customer Advisory Board (CAB)\n\nOur most strategic enterprise customers are invited to join our Customer Advisory Board. The CAB is a forum for our product and executive leadership to:\n\n- Share our long-term product roadmap and strategy.\n- Gather direct feedback on the challenges and needs of large-scale enterprises.\n- Co-innovate and validate new feature concepts before development begins.\n\nThe CAB ensures that the voice of the enterprise is a primary driver of our platform's evolution.",
+      "section": "17.1 Change Management &amp; Adoption Services",
+      "token_count": 347,
+      "char_count": 1390,
+      "position": 44,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    },
+    {
+      "chunk_id": "chunk_045",
+      "content": "The CAB ensures that the voice of the enterprise is a primary driver of our platform's evolution.\n\n## 17.3 Service Level Agreement (SLA) Breakdown\n\nThe 99.99% uptime SLA for our Enterprise plan is contractually guaranteed and clearly defined.\n\n- Definition of \"Uptime\": The percentage of total minutes in a calendar month that the core messaging, file sharing, and search services of the Acme platform are available.\n- Exclusions: The SLA does not apply to downtime resulting from:\n- Scheduled maintenance (with at least 48 hours prior notice).\n- Failures of third-party integrations or customer-side networks.\n- Force majeure events beyond our reasonable control.\n\n●\n\n- Service Credits: In the event we do not meet the 99.99% uptime commitment, customers are eligible for service credits applied to their next billing cycle, calculated as a percentage of their monthly fee, scaling with the duration of the downtime. A detailed credit table is provided in our Master Subscription Agreement (MSA).",
+      "section": "17.3 Service Level Agreement (SLA) Breakdown",
+      "token_count": 249,
+      "char_count": 997,
+      "position": 45,
+      "metadata": {
+        "source": "/Users/ritwikyadav/work/sifthub-assignment/ACME_Enterprise_Platform.docx_1.pdf",
+        "extraction_method": "docling",
+        "extraction_date": "2025-10-20T06:41:28.556765"
+      }
+    }
+  ]
+}

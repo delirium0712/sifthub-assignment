@@ -1,0 +1,12 @@
+docling
+sentence-transformers
+faiss-cpu
+langchain
+langchain-community
+langchain-text-splitters
+anthropic
+pillow
+pandas
+matplotlib
+seaborn
+rank-bm25

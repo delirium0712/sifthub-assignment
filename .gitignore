@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Logs and Process Files
+*.log
+*.pid
+
+# Large Model Caches (optional - uncomment if you don't want to commit)
+# indexes/
+# .cache/
+# ~/.cache/huggingface/
+
+# Temporary Files
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Documentation Build
+docs/_build/
